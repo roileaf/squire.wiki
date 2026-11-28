@@ -4,10 +4,15 @@
 
 It has two parts:
 
+
 - **A Foundry module.** When a GM has a world open, it sends a snapshot of each linked character's rolls to the bot. It also carries out what the GM approves from Discord: applying damage, conditions, initiative and so on.
 - **A small Discord bot.** You host it. Players roll with slash commands, and GMs get a private DM for every roll.
 
 Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerheart**. One bot can serve several campaigns at once, each linked to its own Discord channels.
+
+![GM DM for a Fireball: each creature's save, damage share and Apply to all](images/spell-save-gm.png)
+
+*Screenshots on this wiki are rendered from the bot's real output, using sample characters.*
 
 ## Start here
 

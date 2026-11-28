@@ -4,6 +4,9 @@
 
 Type **`/roll`** and start typing in **`what`**. Autocomplete lists everything your character can roll in this campaign, grouped like "Skill: Athletics", "Attack: Longsword", "Spell: Fireball (basic Reflex, DC 23)".
 
+![/roll autocomplete listing a character's rolls](images/roll-autocomplete.png)
+
+
 Optional parts of `/roll`:
 
 | Option | Use |
@@ -36,9 +39,15 @@ A GM can run `/request`. You get a ping and a **Roll …** button; press it to r
 - In PF2e, if a situation changes the damage, you pick it from a menu: "Target off-guard: +1d6 Sneak Attack", "Hunted prey", "Personal Antithesis (+4)" and so on. If the target is already off-guard, it's picked for you.
 - Critical specialization effects appear on critical damage cards (PF2e).
 
+![An attack against a target, followed by the automatic damage request](images/strike-hit.png)
+
+
 ## Spell saves
 
 Cast a spell with a save (e.g. Fireball). The card rolls the damage and asks **"Who's in the area?"**. Pick every creature in the area (the thread target is pre-selected) and the bot rolls each one's save against your spell DC. You see that the saves were rolled; the GM sees each result and applies the damage and conditions.
+
+![Fireball card with the "Who's in the area?" menu](images/spell-save-menu.png)
+
 
 ## Skill actions (PF2e/SF2e)
 

@@ -17,6 +17,9 @@ d20 rolls with **advantage/disadvantage** through `mode`. The GM sets the DC (Se
 
 Advantage from conditions isn't detected; players choose `mode` themselves.
 
+![5e critical hit against a target, with the critical damage request and Inspiration reroll](images/dnd5e-crit.png)
+
+
 ## Attacks and damage
 
 - With a target, the attack is judged against its AC. A hit asks for damage automatically, and a crit asks for critical damage (doubled dice).

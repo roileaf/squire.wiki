@@ -39,6 +39,11 @@ Checks use the four degrees of success, with natural 20/1 shifting the degree. T
    - **Conditions** come from the spell's outcome text, e.g. Fear gives Frightened 1/2/3 and Fleeing. The four outcomes are shown once below the list, and **Apply conditions** sets them. "As failure, but…" outcomes inherit the failure's conditions.
 5. **Reveal outcomes** posts each creature's outcome, never the DC.
 
+![Fireball: basic Reflex saves with damage shares](images/spell-save-gm.png)
+
+![Fear: conditions per creature and the spell's outcomes](images/fear-gm.png)
+
+
 Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paralyzed), so remove conditions when they end.
 
 ## Skill actions
@@ -58,6 +63,9 @@ Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paraly
 - The DC is 10 + the creature's save or Perception modifier. Without a synced defense, use Set DC.
 - Conditions (Prone, Grabbed, Restrained, Frightened N, Off-Guard) get an **Apply** button. Frightened is raised, never lowered. Movement and item effects are shown as text.
 - Disarm and Feint require training, which isn't checked.
+
+![Trip judged against the creature's Reflex DC, with Apply Prone](images/trip-gm.png)
+
 
 ## Hero Points, initiative, dying
 

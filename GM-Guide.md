@@ -20,6 +20,13 @@ Every roll is DM'd to each GM: public, secret and requested rolls alike. The DM 
 | **Apply Prone to Goblin** (and so on) | Applies a skill action's condition, on the target or, on a critical failure, on the roller. |
 | **Reveal outcomes** | Posts each creature's save outcome for a spell. |
 
+![GM DM waiting for a DC](images/check-gm-unset.png)
+
+![GM DM for an attack judged against the target's AC](images/strike-gm-dm.png)
+
+![GM DM for damage with Apply, Half and Double](images/damage-gm-apply.png)
+
+
 Everything that changes Foundry is **queued**. The DM shows ⏳, and then ✅ once Foundry has applied it, within about 20 seconds while a GM has the world open. If it fails, the DM shows ⚠️ with the reason and the button comes back.
 
 ## Asking for rolls
@@ -27,6 +34,11 @@ Everything that changes Foundry is **queued**. The DM shows ⏳, and then ✅ on
 - **`/request what:Perception player:@Ezren dc:20`** asks one player. With a DC, the outcome is in your DM as soon as they roll, and a hit asks for damage right away.
 - **`/request what:Perception everyone:True dc:15`** pings every linked PC that has the roll. One summary DM fills in as they roll: "✅ Valeros — 22 · Success", "⏳ Ezren".
 - Add `secret:True` to keep the results from the players.
+
+![Group request pinging the party](images/group-request.png)
+
+![Group check summary DM filling in](images/group-summary.png)
+
 
 You can press any player's buttons yourself if they're away.
 

@@ -26,6 +26,9 @@ Rolls are **2d10 + characteristic**:
 
 The tier and the ability's effect for that tier are **public**, since the dice decide them, e.g. "Tier 2 — 6 damage; slowed (save ends)".
 
+![Draw Steel ability with its tier and effect](images/draw-steel.png)
+
+
 ## Tests
 
 Tests need a **difficulty**: pick **Easy / Medium / Hard** in the GM DM. `/request` works for asking for a test, but its `dc` option doesn't apply to Draw Steel. The outcome stays in the DM until you reveal it:
