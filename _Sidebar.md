@@ -1,0 +1,22 @@
+**[Home](Home)**
+
+**Getting started**
+- [Installation](Installation)
+- [Bot Setup](Bot-Setup)
+- [Foundry Setup](Foundry-Setup)
+
+**Using it**
+- [Player Guide](Player-Guide)
+- [GM Guide](GM-Guide)
+- [Commands](Commands)
+
+**Systems**
+- [Pathfinder 2e / Starfinder 2e](Pathfinder-2e)
+- [D&D 5e](DnD-5e)
+- [Draw Steel](Draw-Steel)
+- [Daggerheart](Daggerheart)
+
+**Reference**
+- [How It Works](How-It-Works)
+- [Security](Security)
+- [Troubleshooting](Troubleshooting)

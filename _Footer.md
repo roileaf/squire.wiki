@@ -1,0 +1,1 @@
+[Discord Roller](https://github.com/roileaf/foundry-discord-dice-roller) · [Releases](https://github.com/roileaf/foundry-discord-dice-roller/releases) · [Issues](https://github.com/roileaf/foundry-discord-dice-roller/issues)

@@ -1,0 +1,54 @@
+# Player Guide
+
+## Rolling
+
+Type **`/roll`** and start typing in **`what`**. Autocomplete lists everything your character can roll in this campaign, grouped like "Skill: Athletics", "Attack: Longsword", "Spell: Fireball (basic Reflex, DC 23)".
+
+Optional parts of `/roll`:
+
+| Option | Use |
+|---|---|
+| `mode` | Advantage / disadvantage (5e, Daggerheart), edge / bane / double edge / double bane (Draw Steel). Only options that fit the roll are offered. |
+| `variant` | An alternate version of an attack, e.g. **MAP 2 (−5)** or **MAP 3 (−10)** in PF2e. |
+| `modifier` | A situational bonus or penalty, e.g. `2` or `-1`. Snapshots don't include temporary buffs, so add them here. |
+| `secret` | Only the GM sees the result. |
+| `target` | The creature you attack or affect, from the active scene (PF2e/SF2e, 5e). Healing spells can also target PCs. |
+| `initiative` | Use this roll as your initiative (e.g. Stealth). It's set in Foundry's combat tracker. |
+
+For free dice, use **`/r formula:2d6+3`** (also `4d6kh3` and the like).
+
+`/link` shows your Discord ID, the channel's ID and which character you're linked to.
+
+## What you see
+
+Your roll is posted in the channel with the dice, the total and anything the dice decide on their own: natural 20s, Draw Steel tiers, Hope/Fear, 5e crits, death saves. **Anything that needs a DC stays private.** The GM gets the outcome in a DM and can **reveal** it in the thread.
+
+Every card's footer says how old your character's stats are. If they're more than two weeks old, ask your GM to open Foundry.
+
+## When the GM asks for a roll
+
+A GM can run `/request`. You get a ping and a **Roll …** button; press it to roll. A group request pings the whole party, and each player presses once.
+
+## Attacks and damage
+
+- Pick a `target` on the attack, or the GM sets one for the thread with `/target`. The attack is then judged against the target's AC right away.
+- **On a hit you're asked for damage automatically**, in the thread: "Roll damage" on a hit, "Roll critical damage" on a critical.
+- In PF2e, if a situation changes the damage, you pick it from a menu: "Target off-guard: +1d6 Sneak Attack", "Hunted prey", "Personal Antithesis (+4)" and so on. If the target is already off-guard, it's picked for you.
+- Critical specialization effects appear on critical damage cards (PF2e).
+
+## Spell saves
+
+Cast a spell with a save (e.g. Fireball). The card rolls the damage and asks **"Who's in the area?"**. Pick every creature in the area (the thread target is pre-selected) and the bot rolls each one's save against your spell DC. You see that the saves were rolled; the GM sees each result and applies the damage and conditions.
+
+## Skill actions (PF2e/SF2e)
+
+Trip, Grapple, Shove, Reposition, Disarm, Demoralize, Feint and Tumble Through are listed under **Skill Action**. The Athletics actions have MAP variants. Add a `target` and they're judged against the creature's Reflex, Fortitude, Will or Perception DC.
+
+## Rerolls
+
+Under a check or attack you may see **Reroll (Hero Point)** in PF2e or **Reroll (Inspiration)** in 5e. Pressing it spends the point in Foundry and rolls again, and the new roll is the one that counts. A reroll can't be rerolled.
+
+## Dying
+
+- **PF2e:** while dying you get **Recovery Check (Dying N)**. It's judged publicly against DC 10 + dying, and your dying value is updated in Foundry.
+- **5e:** roll **Death Saving Throw**. The success or failure is marked on your sheet. A natural 20 brings you back at 1 HP; a natural 1 counts as two failures.

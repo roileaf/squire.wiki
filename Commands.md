@@ -1,0 +1,51 @@
+# Commands
+
+## `/roll`: anything your character can roll
+
+| Option | Who | Description |
+|---|---|---|
+| `what` (required) | everyone | The roll, picked from autocomplete. |
+| `mode` | everyone | Advantage/disadvantage, edge/bane/double edge/double bane. Only options that fit the roll are offered. |
+| `variant` | everyone | Attack variant, e.g. MAP 2 / MAP 3, or "MAP 2 vs prey" for a Flurry ranger. |
+| `modifier` | everyone | Situational bonus/penalty, −20 to +20. |
+| `secret` | everyone | Only the GM sees the result. |
+| `target` | everyone | Creature on the active scene you attack or affect. Healing and creature rolls can target PCs (`pc:…`). |
+| `initiative` | everyone | Use this roll as initiative in the combat tracker. |
+| `pc` | GM | Roll as this PC. |
+| `npc` | GM | Roll as a creature on the active scene. Secret by default. |
+| `dc` | GM | Judge the roll against this DC. |
+
+## `/r`: free dice
+
+| Option | Description |
+|---|---|
+| `formula` (required) | e.g. `2d6+3`, `4d6kh3`, `1d20+5`. |
+| `secret` | Only the GM sees the result. |
+
+## `/request`: GM asks for a roll
+
+| Option | Description |
+|---|---|
+| `what` (required) | The roll. |
+| `player` | Who should roll. |
+| `everyone` | Ask every linked PC that has the roll, with one summary DM. |
+| `dc` | Hidden DC / Difficulty. The outcome goes straight to your DM. |
+| `secret` | Hide the results from players. |
+
+## `/target`: GM sets the thread's target
+
+| Option | Description |
+|---|---|
+| `target` (required) | A creature on the active scene, or `clear`. |
+| `offguard` | Treat it as off-guard (flanked, can't see the attacker…). |
+
+## `/hero`: GM gives Hero Points / Inspiration
+
+| Option | Description |
+|---|---|
+| `player` (required) | Who gets it. |
+| `amount` | Default 1. Use a negative number to take points away (−3 to 3). |
+
+## `/link`
+
+Shows your Discord ID, this channel's ID and your linked character in this campaign. Only you see the reply.
