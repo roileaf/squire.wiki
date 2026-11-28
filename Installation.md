@@ -12,7 +12,7 @@
 In Foundry: **Add-on Modules → Install Module**, paste this manifest URL and click **Install**:
 
 ```
-https://github.com/roileaf/foundry-discord-dice-roller/releases/download/v0.3.1/module.json
+https://github.com/roileaf/foundry-discord-dice-roller/releases/latest/download/module.json
 ```
 
 Then enable **Discord Roller** in each world you want players to roll from.
@@ -41,6 +41,6 @@ Then continue with [Bot Setup](Bot-Setup).
 
 ## Updating
 
-- **Module:** update it from Foundry's module list as usual. Prereleases are pinned to their version's manifest, so for a newer prerelease, install from its release page.
+- **Module:** update it from Foundry's module list as usual. The manifest always points at the latest release, so Foundry finds new versions on its own.
 - **Bot:** copy the new `bot/` folder over your copy. Keep your `.env` and `data/`. Then run `npm install`, `npm run register` (in case commands changed) and restart the bot.
 - After updating the module, **reload Foundry (F5)** in the GM browser so it runs the new code.

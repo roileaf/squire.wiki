@@ -41,4 +41,4 @@ Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerhea
 
 ## Status
 
-**0.3.1 is a prerelease.** PF2e has been played live. SF2e, D&D 5e, Draw Steel and Daggerheart have only been tested against sample data so far. Please [report issues](https://github.com/roileaf/foundry-discord-dice-roller/issues).
+**0.3.x is a prerelease.** PF2e has been played live. SF2e, D&D 5e, Draw Steel and Daggerheart have only been tested against sample data so far. Please [report issues](https://github.com/roileaf/foundry-discord-dice-roller/issues).
