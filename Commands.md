@@ -58,7 +58,9 @@ See [Kingdom Turn](Kingdom-Turn).
 |---|---|---|
 | `status` | anyone in a linked channel | The kingdom's level, Control DC, Unrest, Fame, resources, commodities, consumption and ruin, and what Discord doesn't apply. |
 | `roll` | linked players, GM | Roll a kingdom activity: `activity` and `skill` (required), `group`, `modifier` (−20 to +20), `secret`. |
+| `eventroll` | linked players, GM | Roll a check against this turn's event or an ongoing event: `event` and `skill` (required), `leader`, `modifier` (−20 to +20), `secret`. |
 | `collect` | GM | Roll the resource dice and collect lumber, luxuries, ore and stone from worksites. |
 | `upkeep` | GM | Add the Unrest increase and pay consumption. |
 | `event` | GM | Roll the kingdom event check. |
+| `turn` | anyone in a linked channel | Repost the turn tracker. |
 | `endturn` | GM | End the kingdom turn. |
