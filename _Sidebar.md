@@ -3,6 +3,7 @@
 **Getting started**
 - [Installation](Installation)
 - [Bot Setup](Bot-Setup)
+- [Hosting](Hosting) (Forge, cloud, VPS)
 - [Foundry Setup](Foundry-Setup)
 
 **Using it**

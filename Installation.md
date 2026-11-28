@@ -5,7 +5,7 @@
 - **Foundry VTT v14** (verified on 14.370)
 - One of the supported systems: PF2e, SF2e, D&D 5e, Draw Steel or Daggerheart
 - A **Discord server** where you can add a bot
-- Somewhere to run the bot with **Node.js 20.12 or newer**. Ideally it's always on: a small VPS, a Raspberry Pi or a home server. Running it on the same PC as Foundry works, but only while that PC is on.
+- Somewhere to run the bot with **Node.js 20.12 or newer**, or Docker. See [Hosting](Hosting) for The Forge, cloud and VPS setups. Ideally it's always on: a small VPS, a Raspberry Pi or a home server. Running it on the same PC as Foundry works, but only while that PC is on.
 
 ## 1. Install the module
 

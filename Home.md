@@ -12,7 +12,7 @@ Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerhea
 ## Start here
 
 1. [Installation](Installation): install the module and get the bot.
-2. [Bot Setup](Bot-Setup): create the Discord application and run the bot.
+2. [Bot Setup](Bot-Setup): create the Discord application and run the bot. On **The Forge** or other cloud hosting, see [Hosting](Hosting).
 3. [Foundry Setup](Foundry-Setup): connect a world, choose its channels, link players to characters.
 
 ## Using it

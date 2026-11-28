@@ -53,6 +53,9 @@ Run `npm run register` again whenever an update adds or changes commands.
 
 ## Keeping it running
 
+For Docker, The Forge, Cloudflare Tunnel, VPS, Railway or Fly.io, see **[Hosting](Hosting)**.
+
+
 - **Linux / Raspberry Pi:** a `systemd` service or `pm2` (`pm2 start npm --name discord-roller -- start`).
 - **Windows:** a Task Scheduler task that runs at logon and starts `npm start` in the bot folder, hidden. A small `.vbs` launcher keeps the window hidden.
 - **Fly.io / Railway / similar:** mount a persistent volume at `DATA_DIR`, or the bot forgets rolls and snapshots on each deploy.

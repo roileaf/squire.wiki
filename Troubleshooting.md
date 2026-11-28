@@ -5,6 +5,7 @@
 - Check the **Bot URL** and that the bot is running: open `<bot url>/api/health` in the same browser.
 - **https Foundry + http bot:** browsers block it. Serve the bot over https, or run it on `http://localhost` on the GM's machine.
 - **Chrome "local network access" prompt:** allow it, when Foundry is on a public address and the bot is on localhost.
+- **Hosted Foundry (The Forge…):** the bot must have a public **https** address. See [Hosting](Hosting).
 - **CORS:** `FOUNDRY_ORIGIN` in the bot's `.env` must exactly match the address in the browser's address bar, including `https` and the port. List every address people use, comma-separated.
 - **Bot token:** the module's Bot token must equal the bot's `FOUNDRY_TOKEN`.
 
