@@ -2,6 +2,10 @@
 
 Do this once per world, as a GM: **Configure Settings → Discord Roller → Set up Discord**.
 
+![The Discord Roller setup window: bot URL and token, campaign channels, and each player's Discord ID and character](images/foundry-setup.png)
+
+*Discord IDs replaced with placeholders.*
+
 ## Connection
 
 - **Bot URL**, e.g. `https://my-bot.example.com` or `http://localhost:8787`.
