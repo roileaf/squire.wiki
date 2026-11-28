@@ -12,7 +12,7 @@
 In Foundry: **Add-on Modules → Install Module**, paste this manifest URL and click **Install**:
 
 ```
-https://github.com/roileaf/foundry-discord-dice-roller/releases/download/v0.3.0/module.json
+https://github.com/roileaf/foundry-discord-dice-roller/releases/download/v0.3.1/module.json
 ```
 
 Then enable **Discord Roller** in each world you want players to roll from.
