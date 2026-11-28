@@ -56,9 +56,9 @@ See [Kingdom Turn](Kingdom-Turn).
 
 | Subcommand | Who | Description |
 |---|---|---|
-| `status` | linked players, GM | The kingdom's level, Control DC, Unrest, Fame, resources, commodities and ruin. |
+| `status` | anyone in a linked channel | The kingdom's level, Control DC, Unrest, Fame, resources, commodities, consumption and ruin, and what Discord doesn't apply. |
 | `roll` | linked players, GM | Roll a kingdom activity: `activity` and `skill` (required), `group`, `modifier` (−20 to +20), `secret`. |
-| `collect` | GM | Roll the resource dice and collect worksite commodities. |
+| `collect` | GM | Roll the resource dice and collect lumber, luxuries, ore and stone from worksites. |
 | `upkeep` | GM | Add the Unrest increase and pay consumption. |
 | `event` | GM | Roll the kingdom event check. |
 | `endturn` | GM | End the kingdom turn. |
