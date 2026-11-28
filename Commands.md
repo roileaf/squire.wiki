@@ -49,3 +49,16 @@
 ## `/link`
 
 Shows your Discord ID, this channel's ID and your linked character in this campaign. Only you see the reply.
+
+## `/kingdom`: Kingmaker kingdom turn (PF2e)
+
+See [Kingdom Turn](Kingdom-Turn).
+
+| Subcommand | Who | Description |
+|---|---|---|
+| `status` | linked players, GM | The kingdom's level, Control DC, Unrest, Fame, resources, commodities and ruin. |
+| `roll` | linked players, GM | Roll a kingdom activity: `activity` and `skill` (required), `group`, `modifier` (−20 to +20), `secret`. |
+| `collect` | GM | Roll the resource dice and collect worksite commodities. |
+| `upkeep` | GM | Add the Unrest increase and pay consumption. |
+| `event` | GM | Roll the kingdom event check. |
+| `endturn` | GM | End the kingdom turn. |

@@ -82,3 +82,7 @@ Every NPC on the active scene is synced with its own rolls, so GMs can use `/rol
 - Stats come from the last sync. Temporary buffs and conditions on the roller aren't included; use `modifier`.
 - Heightened spells use base-level damage.
 - Condition durations aren't tracked.
+
+## Kingmaker kingdoms
+
+With PF2e Kingmaker Tools active, you can run the kingdom turn from Discord. See [Kingdom Turn](Kingdom-Turn).
