@@ -30,13 +30,16 @@ Discord Roller reads the Kingmaker Tools sheet and makes small changes to it. It
 | `activity` (required) | Picked from autocomplete. Only activities your kingdom allows are listed. |
 | `skill` (required) | Only skills the activity accepts, and that your kingdom is trained enough to use. |
 | `group` | The group you negotiate with, for diplomacy activities. |
+| `leader` | The leader performing it, listed as "Ruler: Valeros". Leave it out to roll as the role your character holds. Vacant roles can't be picked. |
 | `modifier` | Situational bonus or penalty, −20 to +20. |
 | `secret` | Only the GM sees the result. |
 
 - The roll uses the kingdom's modifier for that skill and is judged against the right DC at once: the Control DC, or the group's negotiation DC. The public card shows the outcome and its text, never the DC.
 - Some activities have no fixed DC (scouting, for example). The GM sets it with **Set DC** in the DM, like any other roll.
 - Activities from V&K Kingdom Turn Helper appear when they are enabled in Kingmaker Tools.
-- Turns are not enforced. If someone rolls a once-per-turn activity again, the GM gets a DM noting "already done this turn", even when there is nothing to apply.
+- The card, the GM DM and Foundry chat name the leader who rolled, for example "Collect Taxes (Trade) · Ruler: Valeros". A GM with no character who leaves out `leader` rolls with no leader.
+- Turns are not enforced. If someone rolls a once-per-turn activity again, the GM gets a DM noting "already done this turn". If a leader makes a second kingdom roll in the same turn, the DM says so ("Ruler (Valeros): 2nd kingdom roll this turn"). Both DMs come even when there is nothing to apply.
+- Naming the leader doesn't change the modifier: leader-specific bonuses (Kingmaker Tools' leadership-modifier mode) aren't applied.
 
 ## The GM DM and Apply buttons
 
