@@ -51,7 +51,7 @@ Cast a spell with a save (e.g. Fireball). The card rolls the damage and asks **"
 
 ## Skill actions (PF2e/SF2e)
 
-Trip, Grapple, Shove, Reposition, Disarm, Demoralize, Feint and Tumble Through are listed under **Skill Action**. The Athletics actions have MAP variants. Add a `target` and they're judged against the creature's Reflex, Fortitude, Will or Perception DC.
+Trip, Grapple, Shove, Reposition, Disarm, Demoralize, Feint, Tumble Through, Create a Diversion, Steal, Escape, Make an Impression and Bon Mot (if you have the feat) are listed under **Skill Action**. Type `action` to see them all. The Athletics actions and Escape have MAP variants. Add a `target` and they're judged against the creature's Reflex, Fortitude, Will, Perception or Athletics DC.
 
 ## Rerolls
 

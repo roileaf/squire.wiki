@@ -58,9 +58,15 @@ Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paraly
 | Reposition | Athletics | Fortitude | Moved up to 10 ft | Moved 5 ft | It can move you 5 ft |
 | Disarm | Athletics | Reflex | Drops the item | −2 with the item | You're off-guard |
 | Tumble Through | Acrobatics | Reflex | Move through | Move through | Movement ends |
+| Create a Diversion | Deception | Perception | Hidden from it, it's off-guard | Hidden from it, it's off-guard | — |
+| Steal | Thievery | Perception | Item taken unnoticed | Item taken unnoticed | It notices |
+| Escape | Athletics or Acrobatics | Athletics | Free + Stride 5 ft | Free | Can't try again this turn |
+| Make an Impression | Diplomacy | Will | Attitude +2 steps | Attitude +1 step | Attitude −1 step |
+| Bon Mot (feat) | Diplomacy | Will | −3 Perception and Will | −2 Perception and Will | You take −2 |
 
-- The Athletics actions have the attack trait, so they get **MAP 2/3**.
-- The DC is 10 + the creature's save or Perception modifier. Without a synced defense, use Set DC.
+- The Athletics actions and Escape have the attack trait, so they get **MAP 2/3**.
+- Bon Mot is listed only for characters with the feat.
+- The DC is 10 + the creature's save, Perception or Athletics modifier (Escape uses the grabber's Athletics DC; for an effect's escape DC, use Set DC). Without a synced defense, use Set DC.
 - Conditions (Prone, Grabbed, Restrained, Frightened N, Off-Guard) get an **Apply** button. Frightened is raised, never lowered. Movement and item effects are shown as text.
 - Disarm and Feint require training, which isn't checked.
 
