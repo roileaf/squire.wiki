@@ -27,6 +27,7 @@
 | Option | Description |
 |---|---|
 | `what` (required) | The roll. |
+| `what2`, `what3`, `what4` | More rolls to choose from: the player gets a button for each and rolls one (e.g. Escape with Athletics or Acrobatics). In a group check, each player picks one they have. |
 | `player` | Who should roll. |
 | `everyone` | Ask every linked PC that has the roll, with one summary DM. |
 | `dc` | Hidden DC / Difficulty. The outcome goes straight to your DM. |
