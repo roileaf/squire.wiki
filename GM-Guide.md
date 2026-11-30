@@ -31,9 +31,10 @@ Everything that changes Foundry is **queued**. The DM shows ⏳, and then ✅ on
 
 ## Asking for rolls
 
-- **`/request what:Perception player:@Ezren dc:20`** asks one player. With a DC, the outcome is in your DM as soon as they roll, and a hit asks for damage right away.
-- **`/request what:Perception everyone:True dc:15`** pings every linked PC that has the roll. One summary DM fills in as they roll: "✅ Valeros — 22 · Success", "⏳ Ezren".
-- Add `secret:True` to keep the results from the players.
+- **`/request`** opens a private form. Pick a player (or **Everyone here**), up to four rolls, an optional target, then **Send**.
+- With one player and a DC, the outcome is in your DM as soon as they roll, and a hit asks for damage right away.
+- With everyone, each linked PC that has the roll is pinged. One summary DM fills in as they roll: "✅ Valeros — 22 · Success", "⏳ Ezren".
+- **Set DCs** sets a hidden DC per roll; a target sets it for attacks and skill actions. **Secret** keeps the results from the players.
 
 ![Group request pinging the party](images/group-request.png)
 

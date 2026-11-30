@@ -20,7 +20,7 @@ Rolls are **Hope d12 + Fear d12 + modifier**:
 
 ## Difficulty
 
-The GM sets the **Difficulty** (Set Difficulty in the DM, or `/request … dc:`). The DM then shows *Success with Hope*, *Failure with Fear* and so on; reveal it when you want.
+The GM sets the **Difficulty** (Set Difficulty in the DM, or **Set DCs** in the `/request` form). The DM then shows *Success with Hope*, *Failure with Fear* and so on; reveal it when you want.
 
 ## Damage
 
