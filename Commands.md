@@ -24,9 +24,11 @@
 
 ## `/request`: GM asks for a roll
 
+Run `/request` with no `what` to open a form that only you see: pick the player (or everyone), the kind of roll and up to four rolls, a target creature, **Pick one** and **Secret**. **Set DCs** gives each roll a hidden DC. **Send** posts the request. Or fill in the options below directly.
+
 | Option | Description |
 |---|---|
-| `what` (required) | The roll. |
+| `what` | The roll. Leave it empty to open the form. |
 | `what2`, `what3`, `what4` | More rolls. The player gets a button for each and rolls every one (in a group check, every one they have). |
 | `pickone` | With several rolls: the player rolls only one of them (e.g. Escape with Athletics or Acrobatics). |
 | `player` | Who should roll. |
