@@ -24,21 +24,18 @@
 
 ## `/request`: GM asks for a roll
 
-Run `/request` with no `what` to open a form that only you see: pick the player (or everyone), the kind of roll and up to four rolls, a target creature, **Pick one** and **Secret**. **Set DCs** gives each roll a hidden DC. **Send** posts the request. Or fill in the options below directly.
+`/request` has no options. It opens a form that only you see:
 
-The player list shows who is in this thread or channel: players who rolled there, plus the thread's members (or who can see the channel). **Everyone here** asks only them; pick **Show all players…** for the rest.
-
-| Option | Description |
+| Part | What it does |
 |---|---|
-| `what` | The roll. Leave it empty to open the form. |
-| `what2`, `what3`, `what4` | More rolls. The player gets a button for each and rolls every one (in a group check, every one they have). |
-| `pickone` | With several rolls: the player rolls only one of them (e.g. Escape with Athletics or Acrobatics). |
-| `player` | Who should roll. |
-| `everyone` | Ask every linked PC that has the roll, with one summary DM. |
-| `dc` | Hidden DC / Difficulty for `what`, and for any roll without its own. The outcome goes straight to your DM. |
-| `dc2`, `dc3`, `dc4` | Hidden DC for `what2`, `what3`, `what4`. |
-| `target` | A creature on the active scene: attacks are judged against its AC, skill actions against its DC. Ignored when `dc` is set. |
-| `secret` | Hide the results from players. |
+| **Who rolls?** | A player, or **Everyone here** (the players in this thread or channel). **Show all players…** lists the rest. |
+| **Kind of roll** | Skill, Skill Action, Save, Perception, Attack… The roll list below shows that kind. |
+| **Rolls** | Up to four, picked across kinds (one attack at most). |
+| **Target** | A creature on the active scene. Attacks use its AC and skill actions its DC; the form shows the number. |
+| **Set DCs** | A hidden DC for each roll the target doesn't cover (AC for an attack without a target). |
+| **Pick one** | With several rolls: the player rolls only one. Off: they roll each. |
+| **Secret** | Hide the results from players. |
+| **Send** | Posts the request: a button per roll. The outcome goes to your DM. |
 
 ## `/target`: GM sets the thread's target
 
