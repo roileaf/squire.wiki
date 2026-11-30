@@ -66,6 +66,7 @@ Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paraly
 
 - The Athletics actions and Escape have the attack trait, so they get **MAP 2/3**.
 - Bon Mot is listed only for characters with the feat.
+- Pick the creature with `target` (on `/roll` or `/request`). Forgot? The GM DM has a **Against which creature?** menu that sets the DC from the creature you pick.
 - The DC is 10 + the creature's save, Perception or Athletics modifier (Escape uses the grabber's Athletics DC; for an effect's escape DC, use Set DC). Without a synced defense, use Set DC.
 - Conditions (Prone, Grabbed, Restrained, Frightened N, Off-Guard) get an **Apply** button. Frightened is raised, never lowered. Movement and item effects are shown as text.
 - Disarm and Feint require training, which isn't checked.

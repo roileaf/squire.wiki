@@ -9,7 +9,7 @@
 | `variant` | everyone | Attack variant, e.g. MAP 2 / MAP 3, or "MAP 2 vs prey" for a Flurry ranger. |
 | `modifier` | everyone | Situational bonus/penalty, −20 to +20. |
 | `secret` | everyone | Only the GM sees the result. |
-| `target` | everyone | Creature on the active scene you attack or affect. Healing and creature rolls can target PCs (`pc:…`). |
+| `target` | everyone | Creature on the active scene you attack or use a skill action on: attacks use its AC, skill actions its DC (Demoralize: Will). Healing and creature rolls can target PCs (`pc:…`). |
 | `initiative` | everyone | Use this roll as initiative in the combat tracker. |
 | `pc` | GM | Roll as this PC. |
 | `npc` | GM | Roll as a creature on the active scene. Secret by default. |
@@ -30,6 +30,7 @@
 | `player` | Who should roll. |
 | `everyone` | Ask every linked PC that has the roll, with one summary DM. |
 | `dc` | Hidden DC / Difficulty. The outcome goes straight to your DM. |
+| `target` | A creature on the active scene: attacks are judged against its AC, skill actions against its DC. Ignored when `dc` is set. |
 | `secret` | Hide the results from players. |
 
 ## `/target`: GM sets the thread's target
