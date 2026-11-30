@@ -24,7 +24,7 @@ Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerhea
 
 - [Player Guide](Player-Guide): `/roll`, damage, targets, rerolls, spell saves.
 - [GM Guide](GM-Guide): DCs, reveals, requests, rolling as creatures, applying results in Foundry.
-- [Commands](Commands): every command and option.
+- [Commands](Commands): every command and what its form does.
 
 ## Game systems
 

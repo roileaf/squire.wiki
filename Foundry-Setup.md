@@ -29,7 +29,7 @@ This is how one bot serves several campaigns, and even several systems.
 For each player, enter their **Discord user ID** (`/link` shows it to them) and pick the character. It defaults to the user's assigned character.
 
 - Each Discord user can have **one character per campaign**.
-- GMs don't need a character. They can roll as any synced PC with `pc:` and as creatures with `npc:` (see [GM Guide](GM-Guide)).
+- GMs don't need a character. They can roll as any synced PC and as creatures with **Who rolls?** in the `/roll` form (see [GM Guide](GM-Guide)).
 
 Click **Save**. That syncs immediately.
 

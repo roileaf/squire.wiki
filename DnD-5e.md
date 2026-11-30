@@ -13,9 +13,9 @@ Built for the dnd5e system (v6). It's tested against sample data so far, not yet
 
 ## Checks
 
-d20 rolls with **advantage/disadvantage** through `mode`. The GM sets the DC (Set DC, `/request`, or `dc:`), and the outcome is Success or Failure. Attacks are **Hit / Miss**, and a natural 20 is a **critical hit**.
+d20 rolls with **advantage/disadvantage** under **Options** in the `/roll` form. The GM sets the DC (Set DC, `/request`, or the **DC** box in the `/roll` form), and the outcome is Success or Failure. Attacks are **Hit / Miss**, and a natural 20 is a **critical hit**.
 
-Advantage from conditions isn't detected; players choose `mode` themselves.
+Advantage from conditions isn't detected; players pick it under **Options** themselves.
 
 ![5e critical hit against a target, with the critical damage request and Inspiration reroll](images/dnd5e-crit.png)
 
@@ -46,11 +46,11 @@ Conditions from 5e spells aren't applied automatically.
 
 ## Heroic Inspiration
 
-**Reroll (Inspiration)** appears under checks and attacks while the PC has Inspiration, and spends it in Foundry. **`/hero player:@x`** gives Inspiration; `amount:-1` removes it.
+**Reroll (Inspiration)** appears under checks and attacks while the PC has Inspiration, and spends it in Foundry. **`/hero`** gives Inspiration, or removes it.
 
 ## Creatures
 
-`/roll npc:Goblin what:Scimitar target:pc:Brin` is judged against Brin's AC, and a creature's save against a PC uses the PC's spell save DC. Creature save abilities (e.g. Breath Weapon) offer the PCs in the area menu.
+A Goblin's Scimitar rolled from the `/roll` form with Brin in the **Target** menu is judged against Brin's AC, and a creature's save against a PC uses the PC's spell save DC. Creature save abilities (e.g. Breath Weapon) offer the PCs in the area menu.
 
 ## Not supported (yet)
 

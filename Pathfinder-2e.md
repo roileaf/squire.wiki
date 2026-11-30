@@ -15,12 +15,12 @@ PF2e and SF2e share the same engine, so they share every feature below. PF2e has
 
 ## Checks
 
-Checks use the four degrees of success, with natural 20/1 shifting the degree. The degree is decided against the DC from `/request`, Set DC, a target, or `dc:`. Natural 20s and 1s are shown publicly; the outcome isn't.
+Checks use the four degrees of success, with natural 20/1 shifting the degree. The degree is decided against the DC from `/request`, Set DC, a target, or the **DC** box in the `/roll` form. Natural 20s and 1s are shown publicly; the outcome isn't.
 
 ## Strikes, targets and damage
 
 - With a target, a Strike is judged against its AC, and **a Success asks for damage, a Critical Success for critical damage**, automatically.
-- Off-guard is read from the creature's conditions (prone, grabbed…). Flanking and hidden attackers can't be detected: use `/target … offguard:True`.
+- Off-guard is read from the creature's conditions (prone, grabbed…). Flanking and hidden attackers can't be detected: use `/target` and tick **Off-guard**.
 - **Damage situations:** when a situation changes the damage, the player picks it. Each situation is read from the character's real rule elements:
   - *Target off-guard: +1d6 Sneak Attack* (also Precision edge and similar)
   - *Hunted prey* (Ranger), including **MAP 2/3 vs prey** variants for Flurry, and Masterful Hunter
@@ -66,7 +66,7 @@ Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paraly
 
 - The Athletics actions and Escape have the attack trait, so they get **MAP 2/3**.
 - Bon Mot is listed only for characters with the feat.
-- Pick the creature with `target` (on `/roll` or `/request`). Forgot? The GM DM has a **Against which creature?** menu that sets the DC from the creature you pick.
+- Pick the creature with the **Target** menu (in the `/roll` or `/request` form). Forgot? The GM DM has a **Against which creature?** menu that sets the DC from the creature you pick.
 - The DC is 10 + the creature's save, Perception or Athletics modifier (Escape uses the grabber's Athletics DC; for an effect's escape DC, use Set DC). Without a synced defense, use Set DC.
 - Conditions (Prone, Grabbed, Restrained, Frightened N, Off-Guard) get an **Apply** button. Frightened is raised, never lowered. Movement and item effects are shown as text.
 - Disarm and Feint require training, which isn't checked.
@@ -82,11 +82,11 @@ Condition durations aren't tracked ("paralyzed for 1 round" is applied as Paraly
 
 ## Creatures
 
-Every NPC on the active scene is synced with its own rolls, so GMs can use `/roll npc:`. Creature Strikes are judged against PC AC, and creature saves against the PC's spell/class DC. They can also use skill actions against PCs and cast save spells at PCs.
+Every NPC on the active scene is synced with its own rolls, so GMs can pick them under **Who rolls?** in the `/roll` form. Creature Strikes are judged against PC AC, and creature saves against the PC's spell/class DC. They can also use skill actions against PCs and cast save spells at PCs.
 
 ## Limits
 
-- Stats come from the last sync. Temporary buffs and conditions on the roller aren't included; use `modifier`.
+- Stats come from the last sync. Temporary buffs and conditions on the roller aren't included; use **Modifier…** in the `/roll` form.
 - Heightened spells use base-level damage.
 - Condition durations aren't tracked.
 

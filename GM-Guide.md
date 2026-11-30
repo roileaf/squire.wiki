@@ -45,27 +45,28 @@ You can press any player's buttons yourself if they're away.
 
 ## Targets
 
-**`/target target:Goblin`** sets the creature that attacks in this thread (or channel) are against. Add `offguard:True` for flanking or a hidden attacker, which can't be detected. `target:clear` removes it. A player's own `target:` on a roll overrides the thread target.
+**`/target`** opens a pop-up where you pick the creature that attacks in this thread (or channel) are against. Tick **Off-guard** for flanking or a hidden attacker, which can't be detected. Pick **No target** to remove it. A player's own **Target** on a roll overrides the thread target.
 
 Targets come from the **active scene** in Foundry. When a creature isn't listed, open its scene so it syncs.
 
 ## Rolling as a PC or a creature
 
-- **`pc:`** rolls as any synced PC: `/roll pc:Valeros what:…`. Without a PC of your own, autocomplete for `what` lists every PC's rolls.
-- **`npc:`** rolls as a creature on the active scene: `/roll npc:Goblin what:Dogslicer target:pc:Valeros`.
+- In the `/roll` form, **Who rolls?** lets you pick a PC or a creature.
+- **A PC** rolls as any synced PC, such as Valeros. Without a PC of your own, the roll list shows that PC's rolls.
+- **A creature** rolls as a creature on the active scene, such as a Goblin using Dogslicer against Valeros (pick Valeros in the **Target** menu).
   - Attacks are judged against the PC's AC, and you get **Roll damage** and then **Apply** to the PC.
   - Saves against a PC use that PC's spell or class DC.
   - Save spells cast by a creature offer the PCs in the area menu.
-  - Creature rolls are **secret by default**; use `secret:False` to show them.
-- **`dc:`** judges any of your rolls against that DC immediately.
+  - Creature rolls are **secret by default**; turn **Secret** off in the form to show them.
+- The **DC** box (in the **Modifier…** pop-up of the `/roll` form) judges any of your rolls against that DC immediately.
 
 ## Hero Points and Inspiration
 
-**`/hero player:@x`** gives a Hero Point (PF2e) or Heroic Inspiration (5e). `amount:2` gives more (PF2e), and `amount:-1` takes one away. It never goes above the maximum or below 0.
+**`/hero`** opens a pop-up: pick the character, then how many to give. It gives a Hero Point (PF2e) or Heroic Inspiration (5e). You can give more (PF2e), or take one away. It never goes above the maximum or below 0.
 
 ## Initiative
 
-An **Initiative** roll, or any roll with `initiative:True`, is set on that character's combatant in Foundry's **active encounter**. The DM confirms, or says "no active encounter" or "not part of the active encounter".
+An **Initiative** roll, or any roll with **Initiative** ticked in the **Modifier…** pop-up, is set on that character's combatant in Foundry's **active encounter**. The DM confirms, or says "no active encounter" or "not part of the active encounter".
 
 ## What players never see
 

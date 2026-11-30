@@ -12,34 +12,37 @@ Discord Roller reads the Kingmaker Tools sheet and makes small changes to it. It
 
 ## Commands
 
-| Command | Who | What it does |
+`/kingdom` opens a menu that only you see, with these buttons:
+
+| Button | Who | What it does |
 |---|---|---|
-| `/kingdom status` | anyone in a linked channel | Shows the kingdom: level, size, Control DC, Unrest, Fame, Resource Points and Dice, commodities, consumption and ruin, and what Discord doesn't apply. |
-| `/kingdom roll` | linked players and GMs | Rolls a kingdom activity. |
-| `/kingdom collect` | GM | Rolls the resource dice and collects lumber, luxuries, ore and stone from worksites. |
-| `/kingdom upkeep` | GM | Adds the turn's Unrest increase and pays consumption. |
-| `/kingdom event` | GM | Rolls the event check. The card and the GM DM name the event. |
-| `/kingdom eventroll` | linked players and GMs | Rolls a check against this turn's event or an ongoing event. |
-| `/kingdom turn` | anyone in a linked channel | Reposts the turn tracker. |
-| `/kingdom endturn` | GM | Ends the turn. |
+| **Status** | anyone in a linked channel | Shows the kingdom: level, size, Control DC, Unrest, Fame, Resource Points and Dice, commodities, consumption and ruin, and what Discord doesn't apply. |
+| **Activity check** | linked players and GMs | Rolls a kingdom activity. |
+| **Collect** | GM | Rolls the resource dice and collects lumber, luxuries, ore and stone from worksites. |
+| **Upkeep** | GM | Adds the turn's Unrest increase and pays consumption. |
+| **Event** | GM | Rolls the event check. The card and the GM DM name the event. |
+| **Event check** | linked players and GMs | Rolls a check against this turn's event or an ongoing event. |
+| **Turn tracker** | anyone in a linked channel | Reposts the turn tracker. |
+| **End turn** | GM | Ends the turn. |
 
 ## Rolling an activity
 
-`/kingdom roll` takes:
+`/kingdom` → **Activity check** has:
 
-| Option | Description |
+| Part | Description |
 |---|---|
-| `activity` (required) | Picked from autocomplete. Only activities your kingdom allows are listed. |
-| `skill` (required) | Only skills the activity accepts, and that your kingdom is trained enough to use. |
-| `group` | The group you negotiate with, for diplomacy activities. |
-| `leader` | The leader performing it, listed as "Ruler: Valeros". Leave it out to roll as the role your character holds. Vacant roles can't be picked. |
-| `modifier` | Situational bonus or penalty, −20 to +20. |
-| `secret` | Only the GM sees the result. |
+| **Phase** and **Activity** | Only activities your kingdom allows are listed. |
+| **Skill** | Only skills the activity accepts, and that your kingdom is trained enough to use. |
+| **Group** | The group you negotiate with, for diplomacy activities. |
+| **Leader / modifier…** | A pop-up. The leader performing it is listed as "Ruler: Valeros"; leave it as is to roll as the role your character holds. Vacant roles can't be picked. The modifier is a situational bonus or penalty, −20 to +20. |
+| **Secret** | Only the GM sees the result. |
+
+Press **Roll** to roll.
 
 - The roll uses the kingdom's modifier for that skill and is judged against the right DC at once: the Control DC, or the group's negotiation DC. The public card shows the outcome and its text, never the DC.
 - Some activities have no fixed DC (scouting, for example). The GM sets it with **Set DC** in the DM, like any other roll.
 - Activities from V&K Kingdom Turn Helper appear when they are enabled in Kingmaker Tools.
-- The card, the GM DM and Foundry chat name the leader who rolled, for example "Collect Taxes (Trade) · Ruler: Valeros". A GM with no character who leaves out `leader` rolls with no leader.
+- The card, the GM DM and Foundry chat name the leader who rolled, for example "Collect Taxes (Trade) · Ruler: Valeros". A GM with no character who picks no leader rolls with no leader.
 - Turns are not enforced. If someone rolls a once-per-turn activity again, the GM gets a DM noting "already done this turn". If a leader makes a second kingdom roll in the same turn, the DM says so ("Ruler (Valeros): 2nd kingdom roll this turn"). Both DMs come even when there is nothing to apply.
 - Naming the leader doesn't change the modifier: leader-specific bonuses (Kingmaker Tools' leadership-modifier mode) aren't applied.
 
@@ -77,21 +80,20 @@ While the kingdom has Fame, a **Reroll (Fame)** button appears under the roll. I
 - The Ruler gets the ruler bonus from structures on the Ruler's leadership activities.
 - The GM DM names the settlement used.
 - Settlement consumption, settlement resource dice (when Kingmaker Tools' setting is on) and settlement storage count in upkeep, collect and storage.
-- `/kingdom status` shows storage for each commodity.
+- `/kingdom` → **Status** shows storage for each commodity.
 - Discord only reads settlements. Building and changing structures stay in Foundry.
 
 ## Event checks
 
-- `/kingdom event` names the event on the card and in the GM DM. The DM has **Ping <leader>**, which pings the leader of the event's first stage, and, for continuous or settlement events, **Add as ongoing event**.
-- Roll the check with `/kingdom eventroll`:
+- `/kingdom` → **Event** names the event on the card and in the GM DM. The DM has **Ping <leader>**, which pings the leader of the event's first stage, and, for continuous or settlement events, **Add as ongoing event**.
+- Roll the check with `/kingdom` → **Event check**:
 
-| Option | Description |
+| Part | Description |
 |---|---|
-| `event` (required) | This turn's event or an ongoing event. An event that is no longer current is refused. |
-| `skill` (required) | A skill the event's current stage allows. |
-| `leader` | The leader rolling. Leave it out to roll as the role your character holds. |
-| `modifier` | Situational bonus or penalty, −20 to +20. |
-| `secret` | Only the GM sees the result. |
+| **Event** | This turn's event or an ongoing event. An event that is no longer current is refused. |
+| **Skill** | A skill the event's current stage allows. |
+| **Leader / modifier…** | A pop-up. The leader rolling (leave it as is to roll as the role your character holds), and a situational bonus or penalty, −20 to +20. |
+| **Secret** | Only the GM sees the result. |
 
 - The DC is the Control DC plus the event's modifier.
 - The roll includes the event's own modifiers, the leader event bonus when the roller holds the leader role for that stage, and the structure event bonus. The card lists them.
@@ -115,7 +117,7 @@ While the kingdom has Fame, a **Reroll (Fame)** button appears under the roll. I
 ## Turn tracker
 
 - One message per turn in the channel. It updates as steps happen: upkeep, collect, commerce activities (Collect Taxes, Improve Lifestyle, Trade Commodities), other activities listed by leader with outcome icons, the event and end turn.
-- It is posted at the first kingdom action of a turn. `/kingdom turn` reposts it, for example if it scrolled away.
+- It is posted at the first kingdom action of a turn. `/kingdom` → **Turn tracker** reposts it, for example if it scrolled away.
 - Secret rolls show 🤫 until the GM reveals them.
 - The tracker only shows progress. It doesn't stop anyone from rolling.
 
@@ -130,7 +132,7 @@ The DM marks these as "apply in Foundry". They have no button:
 
 ## Limits
 
-- **Modifiers are not complete.** The roll includes ability and proficiency, invested leaders, vacancies, Unrest, ruin penalties, structure bonuses and your custom modifiers when they depend only on skill, ability, phase or activity. It leaves out **feat and feature bonuses**, leadership-modifier mode, army penalties and any custom modifier using other conditions. `/kingdom status` lists these under **Not applied by Discord**. Add a missing bonus with the `modifier` option.
+- **Modifiers are not complete.** The roll includes ability and proficiency, invested leaders, vacancies, Unrest, ruin penalties, structure bonuses and your custom modifiers when they depend only on skill, ability, phase or activity. It leaves out **feat and feature bonuses**, leadership-modifier mode, army penalties and any custom modifier using other conditions. `/kingdom` → **Status** lists these under **Not applied by Discord**. Add a missing bonus in the **Leader / modifier…** pop-up.
 - With **Automate Stats** on in Kingmaker Tools (the default), ability scores, skill ranks and ruin thresholds are worked out from your charter, heartland, government, features and feats, as Kingmaker Tools does. With it off, the numbers typed on the sheet are used.
 - A settlement event is tied to the active settlement when you add it. Its structure bonus comes from the current active settlement.
 - "Choose one" is found from the outcome's text. If the wording is unusual, the choice may not be split into options. The DM warns when it suspects one.

@@ -18,7 +18,7 @@ Rolls are **2d10 + characteristic**:
 | 17 or more | Tier 3 |
 | Natural 19–20 | Tier 3, critical |
 
-`mode`:
+Under **Options** in the `/roll` form:
 - **Edge** gives +2 and **bane** −2.
 - **Double edge** raises the tier by one and **double bane** lowers it by one.
 

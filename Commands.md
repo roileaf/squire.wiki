@@ -1,26 +1,23 @@
 # Commands
 
+No command has options: type the command name and press Enter. Most open a **form**, a message only you see, with menus and buttons. `/r`, `/target` and `/hero` open a **pop-up** instead.
+
 ## `/roll`: anything your character can roll
 
-| Option | Who | Description |
+| Part | Who | What it does |
 |---|---|---|
-| `what` (required) | everyone | The roll, picked from autocomplete. |
-| `mode` | everyone | Advantage/disadvantage, edge/bane/double edge/double bane. Only options that fit the roll are offered. |
-| `variant` | everyone | Attack variant, e.g. MAP 2 / MAP 3, or "MAP 2 vs prey" for a Flurry ranger. |
-| `modifier` | everyone | Situational bonus/penalty, −20 to +20. |
-| `secret` | everyone | Only the GM sees the result. |
-| `target` | everyone | Creature on the active scene you attack or use a skill action on: attacks use its AC, skill actions its DC (Demoralize: Will). Healing and creature rolls can target PCs (`pc:…`). |
-| `initiative` | everyone | Use this roll as initiative in the combat tracker. |
-| `pc` | GM | Roll as this PC. |
-| `npc` | GM | Roll as a creature on the active scene. Secret by default. |
-| `dc` | GM | Judge the roll against this DC. |
+| **Who rolls?** | GM | One of the PCs, or a creature on the active scene (secret by default). **Change roller** brings the list back. |
+| **Kind of roll** | everyone | Skill, Skill Action, Save, Perception, Attack… The list below shows that kind. |
+| **Roll** | everyone | The roll itself. |
+| **Options** | everyone | Only when the roll has them: attack variants (MAP 2 / MAP 3, "MAP 2 vs prey"), advantage/disadvantage, edge/bane/double edge/double bane. |
+| **Target** | everyone | Only for attacks, skill actions, spell attacks and healing/damage rolls: attacks use the creature's AC, skill actions its DC (Demoralize: Will). Healing and creature rolls can target PCs. Without one, the thread's target applies. |
+| **Modifier…** | everyone | A pop-up: situational bonus/penalty (−20 to +20), **Initiative** (use the roll as initiative in the combat tracker), and for GMs a **DC** to judge the roll against. |
+| **Secret** | everyone | Only the GM sees the result. |
+| **Roll** button | everyone | Posts the roll in the channel and closes the form. |
 
 ## `/r`: free dice
 
-| Option | Description |
-|---|---|
-| `formula` (required) | e.g. `2d6+3`, `4d6kh3`, `1d20+5`. |
-| `secret` | Only the GM sees the result. |
+A pop-up: the **dice formula** (`2d6+3`, `4d6kh3`, `1d20+5`) and **who sees the result** (everyone, or only the GM).
 
 ## `/request`: GM asks for a roll
 
@@ -39,17 +36,11 @@
 
 ## `/target`: GM sets the thread's target
 
-| Option | Description |
-|---|---|
-| `target` (required) | A creature on the active scene, or `clear`. |
-| `offguard` | Treat it as off-guard (flanked, can't see the attacker…). |
+A pop-up: a creature on the active scene (or **No target** to clear it), and **Off-guard** (flanked, can't see the attacker…).
 
 ## `/hero`: GM gives Hero Points / Inspiration
 
-| Option | Description |
-|---|---|
-| `player` (required) | Who gets it. |
-| `amount` | Default 1. Use a negative number to take points away (−3 to 3). |
+A pop-up: the character, and how many to give (1–3) or take away.
 
 ## `/link`
 
@@ -59,13 +50,15 @@ Shows your Discord ID, this channel's ID and your linked character in this campa
 
 See [Kingdom Turn](Kingdom-Turn).
 
-| Subcommand | Who | Description |
+`/kingdom` opens a menu that only you see:
+
+| Button | Who | What it does |
 |---|---|---|
-| `status` | anyone in a linked channel | The kingdom's level, Control DC, Unrest, Fame, resources, commodities, consumption and ruin, and what Discord doesn't apply. |
-| `roll` | linked players, GM | Roll a kingdom activity: `activity` and `skill` (required), `group`, `modifier` (−20 to +20), `secret`. |
-| `eventroll` | linked players, GM | Roll a check against this turn's event or an ongoing event: `event` and `skill` (required), `leader`, `modifier` (−20 to +20), `secret`. |
-| `collect` | GM | Roll the resource dice and collect lumber, luxuries, ore and stone from worksites. |
-| `upkeep` | GM | Add the Unrest increase and pay consumption. |
-| `event` | GM | Roll the kingdom event check. |
-| `turn` | anyone in a linked channel | Repost the turn tracker. |
-| `endturn` | GM | End the kingdom turn. |
+| **Status** | anyone in a linked channel | The kingdom's level, Control DC, Unrest, Fame, resources, commodities, consumption and ruin, and what Discord doesn't apply. |
+| **Activity check** | linked players, GM | Pick the phase, the activity, the kingdom skill and, for negotiations, the group. **Leader / modifier…** sets the leader rolling (default: the role your character holds) and a modifier (−20 to +20). **Secret**, then **Roll**. |
+| **Event check** | linked players, GM | Pick this turn's event or an ongoing event, and a skill its stage allows. Leader, modifier and Secret as above. |
+| **Turn tracker** | anyone in a linked channel | Repost the turn tracker. |
+| **Collect** | GM | Roll the resource dice and collect lumber, luxuries, ore and stone from worksites. |
+| **Upkeep** | GM | Add the Unrest increase and pay consumption. |
+| **Event** | GM | Roll the kingdom event check. |
+| **End turn** | GM | End the kingdom turn. |

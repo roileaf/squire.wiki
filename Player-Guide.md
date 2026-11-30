@@ -2,23 +2,22 @@
 
 ## Rolling
 
-Type **`/roll`** and start typing in **`what`**. Autocomplete lists everything your character can roll in this campaign, grouped like "Skill: Athletics", "Attack: Longsword", "Spell: Fireball (basic Reflex, DC 23)".
-
-![/roll autocomplete listing a character's rolls](images/roll-autocomplete.png)
+Type **`/roll`** and press Enter. A private form opens. Pick a **Kind of roll**, then the **Roll** from the list. It lists everything your character can roll in this campaign, such as "Skill: Athletics", "Attack: Longsword", "Spell: Fireball (basic Reflex, DC 23)".
 
 
-Optional parts of `/roll`:
+Other parts of the `/roll` form:
 
-| Option | Use |
+| Part | Use |
 |---|---|
-| `mode` | Advantage / disadvantage (5e, Daggerheart), edge / bane / double edge / double bane (Draw Steel). Only options that fit the roll are offered. |
-| `variant` | An alternate version of an attack, e.g. **MAP 2 (−5)** or **MAP 3 (−10)** in PF2e. |
-| `modifier` | A situational bonus or penalty, e.g. `2` or `-1`. Snapshots don't include temporary buffs, so add them here. |
-| `secret` | Only the GM sees the result. |
-| `target` | The creature you attack or affect, from the active scene (PF2e/SF2e, 5e). Healing spells can also target PCs. |
-| `initiative` | Use this roll as your initiative (e.g. Stealth). It's set in Foundry's combat tracker. |
+| **Options** | Advantage / disadvantage (5e, Daggerheart), edge / bane / double edge / double bane (Draw Steel), or an alternate version of an attack, e.g. **MAP 2 (−5)** or **MAP 3 (−10)** in PF2e. Only options that fit the roll are offered. |
+| **Modifier…** | A pop-up for a situational bonus or penalty, e.g. `2` or `-1`. Snapshots don't include temporary buffs, so add them here. |
+| **Secret** | Only the GM sees the result. |
+| **Target** | The creature you attack or affect, from the active scene (PF2e/SF2e, 5e). Healing spells can also target PCs. |
+| **Initiative** (in the **Modifier…** pop-up) | Use this roll as your initiative (e.g. Stealth). It's set in Foundry's combat tracker. |
 
-For free dice, use **`/r formula:2d6+3`** (also `4d6kh3` and the like).
+When it looks right, press the **Roll** button.
+
+For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` and the like).
 
 `/link` shows your Discord ID, the channel's ID and which character you're linked to.
 
@@ -34,7 +33,7 @@ A GM can run `/request`. You get a ping and a **Roll …** button; press it to r
 
 ## Attacks and damage
 
-- Pick a `target` on the attack, or the GM sets one for the thread with `/target`. The attack is then judged against the target's AC right away.
+- Pick a **Target** on the attack, or the GM sets one for the thread with `/target`. The attack is then judged against the target's AC right away.
 - **On a hit you're asked for damage automatically**, in the thread: "Roll damage" on a hit, "Roll critical damage" on a critical.
 - In PF2e, if a situation changes the damage, you pick it from a menu: "Target off-guard: +1d6 Sneak Attack", "Hunted prey", "Personal Antithesis (+4)" and so on. If the target is already off-guard, it's picked for you.
 - Critical specialization effects appear on critical damage cards (PF2e).
@@ -51,7 +50,7 @@ Cast a spell with a save (e.g. Fireball). The card rolls the damage and asks **"
 
 ## Skill actions (PF2e/SF2e)
 
-Trip, Grapple, Shove, Reposition, Disarm, Demoralize, Feint, Tumble Through, Create a Diversion, Steal, Escape, Make an Impression and Bon Mot (if you have the feat) are listed under **Skill Action**. Type `action` to see them all. The Athletics actions and Escape have MAP variants. Add a `target` and they're judged against the creature's Reflex, Fortitude, Will, Perception or Athletics DC.
+Trip, Grapple, Shove, Reposition, Disarm, Demoralize, Feint, Tumble Through, Create a Diversion, Steal, Escape, Make an Impression and Bon Mot (if you have the feat) are listed under **Skill Action**. The Athletics actions and Escape have MAP variants under **Options**. Add a **Target** and they're judged against the creature's Reflex, Fortitude, Will, Perception or Athletics DC.
 
 ## Rerolls
 

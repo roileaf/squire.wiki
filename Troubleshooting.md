@@ -9,13 +9,17 @@
 - **CORS:** `FOUNDRY_ORIGIN` in the bot's `.env` must exactly match the address in the browser's address bar, including `https` and the port. List every address people use, comma-separated.
 - **Bot token:** the module's Bot token must equal the bot's `FOUNDRY_TOKEN`.
 
-## `/roll` shows no options, or "No character data yet"
+## `/roll` shows no rolls, or "No character data yet"
 
 - The GM needs to open the world once with the module enabled, so it syncs. Use **Sync now** in the setup window to force it.
 - "You're not linked to a character": add the player's Discord ID in the setup window (`/link` shows it).
 - "This channel isn't linked to a campaign": add the channel ID (shown in the message) to the world's channels.
 
-## "Loading options failed" in autocomplete
+## Discord still shows old options on a command
+
+Restart Discord or press Ctrl+R.
+
+## The roll list is empty or "Loading options failed"
 
 The bot is offline, or restarting. Check its log.
 
