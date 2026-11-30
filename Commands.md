@@ -26,6 +26,8 @@
 
 Run `/request` with no `what` to open a form that only you see: pick the player (or everyone), the kind of roll and up to four rolls, a target creature, **Pick one** and **Secret**. **Set DCs** gives each roll a hidden DC. **Send** posts the request. Or fill in the options below directly.
 
+The player list shows who is in this thread or channel: players who rolled there, plus the thread's members (or who can see the channel). **Everyone here** asks only them; pick **Show all players…** for the rest.
+
 | Option | Description |
 |---|---|
 | `what` | The roll. Leave it empty to open the form. |
