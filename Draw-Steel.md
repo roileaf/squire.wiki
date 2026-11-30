@@ -31,7 +31,7 @@ The tier and the ability's effect for that tier are **public**, since the dice d
 
 ## Tests
 
-Tests need a **difficulty**: pick **Easy / Medium / Hard** in the GM DM. `/request` works for asking for a test, but its `dc` option doesn't apply to Draw Steel. The outcome stays in the DM until you reveal it:
+Tests need a **difficulty**: pick **Easy / Medium / Hard** in the GM DM. Or set it up front: in the `/request` form, **Set difficulty** takes easy, medium or hard per test, and the test is judged as soon as it's rolled. The outcome stays in the DM until you reveal it:
 
 | Difficulty | Tier 1 | Tier 2 | Tier 3 |
 |---|---|---|---|

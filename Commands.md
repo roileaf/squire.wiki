@@ -32,7 +32,7 @@
 | **Kind of roll** | Skill, Skill Action, Save, Perception, Attack… The roll list below shows that kind. |
 | **Rolls** | Up to four, picked across kinds (one attack at most). |
 | **Target** | A creature on the active scene. Attacks use its AC and skill actions its DC; the form shows the number. |
-| **Set DCs** | A hidden DC for each roll the target doesn't cover (AC for an attack without a target). |
+| **Set DCs** | A hidden DC for each roll the target doesn't cover (AC for an attack without a target). Daggerheart asks for a **Difficulty**, Draw Steel tests for **easy, medium or hard**; the button then reads **Set difficulty**. Draw Steel abilities have nothing to set. |
 | **Pick one** | With several rolls: the player rolls only one. Off: they roll each. |
 | **Secret** | Hide the results from players. |
 | **Send** | Posts the request: a button per roll. The outcome goes to your DM. |
