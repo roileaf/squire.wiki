@@ -53,12 +53,134 @@ Run `npm run register` again whenever an update adds or changes commands.
 
 ## Keeping it running
 
-For Docker, The Forge, Cloudflare Tunnel, VPS, Railway or Fly.io, see **[Hosting](Hosting)**.
+`npm start` stops when you close the window. To keep the bot running in the background, start it again after a crash, and start it when the computer starts, pick the method for your system below. Run every command **in the bot folder** (the one with `.env`), because the bot reads `.env` from the folder it starts in.
 
+For Docker, The Forge, Cloudflare Tunnel, VPS, Railway or Fly.io, see **[Hosting](Hosting)**. On Fly.io, Railway and similar hosts, mount a persistent volume at `DATA_DIR`, or the bot forgets rolls and snapshots on each deploy.
 
-- **Linux / Raspberry Pi:** a `systemd` service or `pm2` (`pm2 start npm --name discord-roller -- start`).
-- **Windows:** a Task Scheduler task that runs at logon and starts `npm start` in the bot folder, hidden. A small `.vbs` launcher keeps the window hidden.
-- **Fly.io / Railway / similar:** mount a persistent volume at `DATA_DIR`, or the bot forgets rolls and snapshots on each deploy.
+### Windows
+
+The bot folder comes with two scripts:
+- `start-bot.ps1` runs the bot, restarts it 30 seconds after it stops, and writes everything to `logs\bot.log`;
+- `start-bot-hidden.vbs` starts that script without a window.
+
+A scheduled task runs them when you log in. Open **PowerShell** in the bot folder.
+
+**Set up once** (starts the bot now and at every logon):
+
+```powershell
+$dir = (Get-Location).Path
+$action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$dir\start-bot-hidden.vbs`"" -WorkingDirectory $dir
+$trigger = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
+$settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+Register-ScheduledTask -TaskName 'Discord Roller' -Action $action -Trigger $trigger -Settings $settings
+Start-ScheduledTask -TaskName 'Discord Roller'
+```
+
+**See the log** (the last 20 lines; add `-Wait` to keep watching, Ctrl+C to stop watching):
+
+```powershell
+Get-Content logs\bot.log -Tail 20
+```
+
+**Restart the bot**, for example after an update. This stops the bot, and the script starts it again within 30 seconds:
+
+```powershell
+Get-CimInstance Win32_Process -Filter "Name='node.exe'" | Where-Object CommandLine -like '*src*index.js*' | ForEach-Object { Stop-Process -Id $_.ProcessId }
+```
+
+**Stop it** until the next logon (or until you run `Start-ScheduledTask -TaskName 'Discord Roller'`). This stops the restart script first, then the bot:
+
+```powershell
+Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object CommandLine -like '*start-bot.ps1*' | ForEach-Object { Stop-Process -Id $_.ProcessId }
+Get-CimInstance Win32_Process -Filter "Name='node.exe'" | Where-Object CommandLine -like '*src*index.js*' | ForEach-Object { Stop-Process -Id $_.ProcessId }
+```
+
+**Remove** the task (run the Stop commands too, to stop the bot now):
+
+```powershell
+Unregister-ScheduledTask -TaskName 'Discord Roller' -Confirm:$false
+```
+
+The bot runs only while you're logged in to Windows. If the PC sleeps, Discord commands fail until it wakes up.
+
+### Linux or Raspberry Pi: pm2
+
+[pm2](https://pm2.keymetrics.io/) keeps Node apps running and starts them at boot.
+
+**Set up once:**
+
+```bash
+sudo npm install -g pm2
+pm2 start src/index.js --name discord-roller
+pm2 save
+pm2 startup
+```
+
+`pm2 startup` prints one `sudo …` command. Run it, so pm2 starts at boot and brings the bot back.
+
+| To | Run |
+|---|---|
+| See if it's running | `pm2 status` |
+| See the log (Ctrl+C to stop watching) | `pm2 logs discord-roller` |
+| Restart it, e.g. after an update | `pm2 restart discord-roller` |
+| Stop it | `pm2 stop discord-roller` |
+| Remove it | `pm2 delete discord-roller && pm2 save` |
+
+### Linux or Raspberry Pi: systemd
+
+Without installing anything extra, a systemd service does the same.
+
+**Set up once.** Create the service file:
+
+```bash
+sudo nano /etc/systemd/system/discord-roller.service
+```
+
+Paste this, and change `User`, `WorkingDirectory` (the full path of the bot folder) and the path to `node` (`which node` prints it):
+
+```ini
+[Unit]
+Description=Discord Roller bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/discord-roller-bot
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Then start it, now and at every boot:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable --now discord-roller
+```
+
+| To | Run |
+|---|---|
+| See if it's running | `systemctl status discord-roller` |
+| See the log (Ctrl+C to stop watching) | `journalctl -u discord-roller -f` |
+| Restart it, e.g. after an update | `sudo systemctl restart discord-roller` |
+| Stop it | `sudo systemctl stop discord-roller` |
+| Stop starting it at boot | `sudo systemctl disable discord-roller` |
+
+### Docker
+
+`restart: unless-stopped` in the [Hosting](Hosting#vps-with-docker--caddy) example already restarts the bot and starts it at boot. Run these in the folder with `docker-compose.yml`:
+
+| To | Run |
+|---|---|
+| See if it's running | `docker compose ps` |
+| See the log (Ctrl+C to stop watching) | `docker compose logs -f bot` |
+| Restart it | `docker compose restart bot` |
+| Rebuild after an update | `docker compose up -d --build` |
+| Stop it | `docker compose stop bot` |
 
 ## Reaching the bot from Foundry
 
