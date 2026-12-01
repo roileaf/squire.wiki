@@ -9,6 +9,8 @@
 
 ## 1. Install the module
 
+Discord Roller isn't in Foundry's package browser, so searching for it there finds nothing. Foundry doesn't list modules that need a separate program, and this one needs the Discord bot you host yourself (step 2). Install it from the manifest URL:
+
 In Foundry: **Add-on Modules → Install Module**, paste this manifest URL and click **Install**:
 
 ```
