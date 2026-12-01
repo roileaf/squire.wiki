@@ -4,6 +4,9 @@
 
 Type **`/roll`** and press Enter. A private form opens. Pick a **Kind of roll**, then the **Roll** from the list. It lists everything your character can roll in this campaign, such as "Skill: Athletics", "Attack: Longsword", "Spell: Fireball (basic Reflex, DC 23)".
 
+Once you have rolled, the form opens on **⭐ Recent**: your last 5 rolls with this character, newest first. Repeating a roll is one pick and then **Roll**.
+
+![The /roll form open on Recent, listing the last rolls](images/roll-form-recent.png)
 
 Other parts of the `/roll` form:
 
@@ -16,6 +19,8 @@ Other parts of the `/roll` form:
 | **Initiative** (in the **Modifier…** pop-up) | Use this roll as your initiative (e.g. Stealth). It's set in Foundry's combat tracker. |
 
 When it looks right, press the **Roll** button.
+
+![The /roll form with Longsword, MAP 2 and a target picked](images/roll-form-attack.png)
 
 For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` and the like).
 

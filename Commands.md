@@ -6,8 +6,8 @@ No command has options: type the command name and press Enter. Most open a **for
 
 | Part | Who | What it does |
 |---|---|---|
-| **Who rolls?** | GM | One of the PCs, or a creature on the active scene (secret by default). **Change roller** brings the list back. |
-| **Kind of roll** | everyone | Skill, Skill Action, Save, Perception, Attack… The list below shows that kind. |
+| **Who rolls?** | GM | Two menus: **A character** (a PC) or **A creature on the scene** (secret by default), up to 25 each. **Change roller** brings them back. |
+| **Kind of roll** | everyone | Skill, Skill Action, Save, Perception, Attack… The list below shows that kind. **⭐ Recent** (first, once you have rolled) lists your last 5 rolls with this character. |
 | **Roll** | everyone | The roll itself. |
 | **Options** | everyone | Only when the roll has them: attack variants (MAP 2 / MAP 3, "MAP 2 vs prey"), advantage/disadvantage, edge/bane/double edge/double bane. |
 | **Target** | everyone | Only for attacks, skill actions, spell attacks and healing/damage rolls: attacks use the creature's AC, skill actions its DC (Demoralize: Will). Healing and creature rolls can target PCs. Without one, the thread's target applies. |

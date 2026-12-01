@@ -25,6 +25,8 @@ Discord Roller reads the Kingmaker Tools sheet and makes small changes to it. It
 | **Turn tracker** | anyone in a linked channel | Reposts the turn tracker. |
 | **End turn** | GM | Ends the turn. |
 
+![The /kingdom menu as the GM sees it, with the turn steps on the second row](images/kingdom-menu.png)
+
 ## Rolling an activity
 
 `/kingdom` → **Activity check** has:
@@ -38,6 +40,8 @@ Discord Roller reads the Kingmaker Tools sheet and makes small changes to it. It
 | **Secret** | Only the GM sees the result. |
 
 Press **Roll** to roll.
+
+![An activity check with phase, activity, skill and group picked](images/kingdom-check.png)
 
 - The roll uses the kingdom's modifier for that skill and is judged against the right DC at once: the Control DC, or the group's negotiation DC. The public card shows the outcome and its text, never the DC.
 - Some activities have no fixed DC (scouting, for example). The GM sets it with **Set DC** in the DM, like any other roll.

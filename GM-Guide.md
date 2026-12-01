@@ -51,7 +51,10 @@ Targets come from the **active scene** in Foundry. When a creature isn't listed,
 
 ## Rolling as a PC or a creature
 
-- In the `/roll` form, **Who rolls?** lets you pick a PC or a creature.
+- In the `/roll` form, **Who rolls?** has two menus: **A character** (your own PC first, then the other PCs) and **A creature on the scene**. Each holds 25; if the scene has more creatures, the form says only the first 25 fit.
+
+![The GM's Who rolls? step: a character menu and a creature menu](images/roll-gm-who.png)
+
 - **A PC** rolls as any synced PC, such as Valeros. Without a PC of your own, the roll list shows that PC's rolls.
 - **A creature** rolls as a creature on the active scene, such as a Goblin using Dogslicer against Valeros (pick Valeros in the **Target** menu).
   - Attacks are judged against the PC's AC, and you get **Roll damage** and then **Apply** to the PC.
