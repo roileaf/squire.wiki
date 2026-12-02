@@ -60,7 +60,7 @@ Two settings in **Configure Settings → Squire**, both per world:
 | Setting | Default | What it does |
 |---|---|---|
 | Live assistant | off | Adds a GM-only hat button to the **Tokens** scene controls that opens the assistant window. Needs the bot running with `ASSISTANT=on`. Reload after changing it. |
-| Live assistant context size | 30000 | How many tokens of journals, notes and scene each question may carry. Larger is more thorough, slower and costlier. |
+| Live assistant context size | 15000 | The most tokens of journals, notes and scene a question may carry. Only passages that match the question are sent (at most 6), so most questions use less. Larger is more thorough, slower and costlier. |
 
 In the window, **Story compendiums** picks adventure compendiums (e.g. Kingmaker's journals) the assistant may search. See [Live Assistant](Live-Assistant).
 

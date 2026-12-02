@@ -121,7 +121,7 @@ Tell your players before you start. It's their voice.
 
 - **Local Whisper:** free, uses your GPU or CPU.
 - **Cloud transcription:** billed by the provider, per minute of audio.
-- **Anthropic API:** billed per use. Each question sends your context (up to **Live assistant context size**, 30000 tokens by default). Lower it to spend less.
+- **Anthropic API:** billed per use. Each question sends your context (up to **Live assistant context size**, 15000 tokens by default; only passages that match the question are sent, so usually less). Lower it to spend less.
 - **Claude Code:** uses your Claude plan's limits.
 
 ## Troubleshooting
