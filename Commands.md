@@ -53,7 +53,7 @@ Posts the active scene in the channel: the map with a lettered and numbered grid
 | **↩️ Undo** | everyone | Take back your last move (the GM can take back anyone's). |
 | **🔍 Whole map / Close up** | everyone | Big maps open close up around your token; switch to the whole map and back. |
 | **🔄** | everyone | Redraw with the latest positions. |
-| **👤 Token…** | everyone | A menu only you see. **Players:** the tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. **GM:** every token by its real name, and **Switch scene** (the active scene and those in Foundry's navigation bar; Foundry activates it when the GM opens the world). |
+| **👤 Token…** | everyone | A menu only you see. **Players:** the tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. **GM:** every token by its real name, **Switch scene** (the active scene and those in Foundry's navigation bar; Foundry activates it when the GM opens the world) and **👁️ Full map (only you)**: the whole scene with real names and no fog. |
 
 Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement and says what it costs and what's left, in the system's terms:
 
@@ -66,6 +66,8 @@ Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up th
 | Others | This turn: 20 ft of 30 ft Speed, 10 ft left. |
 
 The count starts again when another token moves. Speed comes from the character sheet (PF2e, SF2e, D&D 5e, Draw Steel).
+
+**Vision.** When the scene has Token Vision on in Foundry, the map shows what the party sees together: what's in line of sight of a player's token and lit (daylight, a lamp, a torch, or within darkvision). Other squares are black, or dimmed once explored. Creatures out of sight aren't drawn, and they don't steer **Go to…**: if your path runs into one, you stop next to it ("something you couldn't see is in the way").
 
 Moves reach Foundry when the GM opens the world. Square grids only.
 
