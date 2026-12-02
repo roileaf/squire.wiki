@@ -8,7 +8,7 @@ Run a PF2e Kingmaker kingdom turn from Discord, between sessions. Players roll k
 - The setting **Sync the Kingmaker kingdom to Discord** turned on (module settings). It is on by default.
 - A GM opens the world once so the kingdom syncs. After that, Discord uses what was last synced.
 
-Discord Roller reads the Kingmaker Tools sheet and makes small changes to it. It never replaces the sheet.
+Squire reads the Kingmaker Tools sheet and makes small changes to it. It never replaces the sheet.
 
 ## Commands
 

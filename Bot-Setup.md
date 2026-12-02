@@ -72,8 +72,8 @@ $dir = (Get-Location).Path
 $action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$dir\start-bot-hidden.vbs`"" -WorkingDirectory $dir
 $trigger = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
 $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-Register-ScheduledTask -TaskName 'Discord Roller' -Action $action -Trigger $trigger -Settings $settings
-Start-ScheduledTask -TaskName 'Discord Roller'
+Register-ScheduledTask -TaskName 'Squire' -Action $action -Trigger $trigger -Settings $settings
+Start-ScheduledTask -TaskName 'Squire'
 ```
 
 **See the log** (the last 20 lines; add `-Wait` to keep watching, Ctrl+C to stop watching):
@@ -88,7 +88,7 @@ Get-Content logs\bot.log -Tail 20
 Get-CimInstance Win32_Process -Filter "Name='node.exe'" | Where-Object CommandLine -like '*src*index.js*' | ForEach-Object { Stop-Process -Id $_.ProcessId }
 ```
 
-**Stop it** until the next logon (or until you run `Start-ScheduledTask -TaskName 'Discord Roller'`). This stops the restart script first, then the bot:
+**Stop it** until the next logon (or until you run `Start-ScheduledTask -TaskName 'Squire'`). This stops the restart script first, then the bot:
 
 ```powershell
 Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object CommandLine -like '*start-bot.ps1*' | ForEach-Object { Stop-Process -Id $_.ProcessId }
@@ -98,7 +98,7 @@ Get-CimInstance Win32_Process -Filter "Name='node.exe'" | Where-Object CommandLi
 **Remove** the task (run the Stop commands too, to stop the bot now):
 
 ```powershell
-Unregister-ScheduledTask -TaskName 'Discord Roller' -Confirm:$false
+Unregister-ScheduledTask -TaskName 'Squire' -Confirm:$false
 ```
 
 The bot runs only while you're logged in to Windows. If the PC sleeps, Discord commands fail until it wakes up.
@@ -111,7 +111,7 @@ The bot runs only while you're logged in to Windows. If the PC sleeps, Discord c
 
 ```bash
 sudo npm install -g pm2
-pm2 start src/index.js --name discord-roller
+pm2 start src/index.js --name squire
 pm2 save
 pm2 startup
 ```
@@ -121,10 +121,10 @@ pm2 startup
 | To | Run |
 |---|---|
 | See if it's running | `pm2 status` |
-| See the log (Ctrl+C to stop watching) | `pm2 logs discord-roller` |
-| Restart it, e.g. after an update | `pm2 restart discord-roller` |
-| Stop it | `pm2 stop discord-roller` |
-| Remove it | `pm2 delete discord-roller && pm2 save` |
+| See the log (Ctrl+C to stop watching) | `pm2 logs squire` |
+| Restart it, e.g. after an update | `pm2 restart squire` |
+| Stop it | `pm2 stop squire` |
+| Remove it | `pm2 delete squire && pm2 save` |
 
 ### Linux or Raspberry Pi: systemd
 
@@ -133,20 +133,20 @@ Without installing anything extra, a systemd service does the same.
 **Set up once.** Create the service file:
 
 ```bash
-sudo nano /etc/systemd/system/discord-roller.service
+sudo nano /etc/systemd/system/squire.service
 ```
 
 Paste this, and change `User`, `WorkingDirectory` (the full path of the bot folder) and the path to `node` (`which node` prints it):
 
 ```ini
 [Unit]
-Description=Discord Roller bot
+Description=Squire bot
 After=network-online.target
 Wants=network-online.target
 
 [Service]
 User=pi
-WorkingDirectory=/home/pi/discord-roller-bot
+WorkingDirectory=/home/pi/squire-bot
 ExecStart=/usr/bin/node src/index.js
 Restart=always
 RestartSec=10
@@ -159,16 +159,16 @@ Then start it, now and at every boot:
 
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl enable --now discord-roller
+sudo systemctl enable --now squire
 ```
 
 | To | Run |
 |---|---|
-| See if it's running | `systemctl status discord-roller` |
-| See the log (Ctrl+C to stop watching) | `journalctl -u discord-roller -f` |
-| Restart it, e.g. after an update | `sudo systemctl restart discord-roller` |
-| Stop it | `sudo systemctl stop discord-roller` |
-| Stop starting it at boot | `sudo systemctl disable discord-roller` |
+| See if it's running | `systemctl status squire` |
+| See the log (Ctrl+C to stop watching) | `journalctl -u squire -f` |
+| Restart it, e.g. after an update | `sudo systemctl restart squire` |
+| Stop it | `sudo systemctl stop squire` |
+| Stop starting it at boot | `sudo systemctl disable squire` |
 
 ### Docker
 

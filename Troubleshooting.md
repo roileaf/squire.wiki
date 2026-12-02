@@ -49,4 +49,4 @@ Cards show how old the stats are. Changes sync automatically while a GM is onlin
 
 ## Still stuck?
 
-[Open an issue](https://github.com/roileaf/foundry-discord-dice-roller/issues). Include the bot log, the browser console (F12) and your system and version.
+[Open an issue](https://github.com/roileaf/squire/issues). Include the bot log, the browser console (F12) and your system and version.

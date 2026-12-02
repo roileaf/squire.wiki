@@ -9,19 +9,19 @@
 
 ## 1. Install the module
 
-Discord Roller isn't in Foundry's package browser, so searching for it there finds nothing. Foundry doesn't list modules that need a separate program, and this one needs the Discord bot you host yourself (step 2). Install it from the manifest URL:
+Squire isn't in Foundry's package browser, so searching for it there finds nothing. Foundry doesn't list modules that need a separate program, and this one needs the Discord bot you host yourself (step 2). Install it from the manifest URL:
 
 In Foundry: **Add-on Modules → Install Module**, paste this manifest URL and click **Install**:
 
 ```
-https://github.com/roileaf/foundry-discord-dice-roller/releases/latest/download/module.json
+https://github.com/roileaf/squire/releases/latest/download/module.json
 ```
 
-Then enable **Discord Roller** in each world you want players to roll from.
+Then enable **Squire** in each world you want players to roll from.
 
 ## 2. Get the bot
 
-The module download contains a `bot/` folder, and the same folder is in the [repository](https://github.com/roileaf/foundry-discord-dice-roller/tree/main/bot).
+The module download contains a `bot/` folder, and the same folder is in the [repository](https://github.com/roileaf/squire/tree/main/bot).
 
 > **Do not run the bot from inside Foundry's Data folder.** Foundry serves every file in a module folder over HTTP, so the bot's `.env` (your Discord token) and `data/` would be downloadable by anyone who can reach your Foundry. The bot refuses to start inside a module folder. See [Security](Security).
 
@@ -30,13 +30,13 @@ Copy it somewhere else first.
 **Windows (PowerShell):**
 
 ```powershell
-robocopy "$env:LOCALAPPDATA\FoundryVTT\Data\modules\discord-roller\bot" "$env:USERPROFILE\discord-roller-bot" /E /XD node_modules data
+robocopy "$env:LOCALAPPDATA\FoundryVTT\Data\modules\squire\bot" "$env:USERPROFILE\squire-bot" /E /XD node_modules data
 ```
 
 **macOS / Linux:**
 
 ```bash
-cp -r /path/to/FoundryVTT/Data/modules/discord-roller/bot ~/discord-roller-bot
+cp -r /path/to/FoundryVTT/Data/modules/squire/bot ~/squire-bot
 ```
 
 Then continue with [Bot Setup](Bot-Setup).

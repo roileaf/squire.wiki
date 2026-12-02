@@ -1,1 +1,1 @@
-[Discord Roller](https://github.com/roileaf/foundry-discord-dice-roller) · [Releases](https://github.com/roileaf/foundry-discord-dice-roller/releases) · [Issues](https://github.com/roileaf/foundry-discord-dice-roller/issues)
+[Squire](https://github.com/roileaf/squire) · [Releases](https://github.com/roileaf/squire/releases) · [Issues](https://github.com/roileaf/squire/issues)

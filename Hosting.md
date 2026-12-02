@@ -47,7 +47,7 @@ Free, no port forwarding, real https. It needs a domain on Cloudflare (a cheap o
 4. Open `https://roller.example.com/api/health`. It should return `{"ok":true,…}`.
 5. Use `https://roller.example.com` as the Bot URL.
 
-Prefer the CLI? Use `cloudflared tunnel login`, then `cloudflared tunnel create discord-roller` and `cloudflared tunnel route dns discord-roller roller.example.com`, with an ingress rule to `http://localhost:8787`.
+Prefer the CLI? Use `cloudflared tunnel login`, then `cloudflared tunnel create squire` and `cloudflared tunnel route dns squire roller.example.com`, with an ingress rule to `http://localhost:8787`.
 
 > Quick tunnels (`*.trycloudflare.com`) get a new address every restart, so you'd have to update the Bot URL each time. Use a named tunnel.
 

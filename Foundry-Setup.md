@@ -1,8 +1,8 @@
 # Foundry Setup
 
-Do this once per world, as a GM: **Configure Settings → Discord Roller → Set up Discord**.
+Do this once per world, as a GM: **Configure Settings → Squire → Set up Discord**.
 
-![The Discord Roller setup window: bot URL and token, campaign channels, and each player's Discord ID and character](images/foundry-setup.png)
+![The Squire setup window: bot URL and token, campaign channels, and each player's Discord ID and character](images/foundry-setup.png)
 
 *Discord IDs replaced with placeholders.*
 
@@ -55,7 +55,7 @@ Creatures on the **active scene** are synced as possible targets, with their AC,
 
 ## Searchable compendiums
 
-**Configure Settings → Discord Roller → Choose compendiums** picks which item compendiums players can read with `/search`. By default: the game system's item compendiums (spells, feats, equipment, actions, conditions…), without effects, bestiaries and adventure content. Tick your homebrew compendiums to add them.
+**Configure Settings → Squire → Choose compendiums** picks which item compendiums players can read with `/search`. By default: the game system's item compendiums (spells, feats, equipment, actions, conditions…), without effects, bestiaries and adventure content. Tick your homebrew compendiums to add them.
 
 **Players can read everything in a ticked compendium**, so leave out anything that would spoil the adventure. Text the system marks GM-only (PF2e's secret blocks) is never uploaded.
 

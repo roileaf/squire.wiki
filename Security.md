@@ -2,7 +2,7 @@
 
 ## Never run the bot inside Foundry's Data folder
 
-Foundry serves **every file inside a module folder over HTTP**. If the bot runs from `Data/modules/discord-roller/bot`, its `.env` (your **Discord bot token** and `FOUNDRY_TOKEN`) and `data/store.json` can be downloaded by anyone who can reach your Foundry.
+Foundry serves **every file inside a module folder over HTTP**. If the bot runs from `Data/modules/squire/bot`, its `.env` (your **Discord bot token** and `FOUNDRY_TOKEN`) and `data/store.json` can be downloaded by anyone who can reach your Foundry.
 
 The bot **refuses to start** inside a Foundry module folder. Copy it elsewhere ([Installation](Installation)). `ALLOW_INSIDE_FOUNDRY=1` overrides the check; don't use it on a Foundry server anyone else can reach.
 
