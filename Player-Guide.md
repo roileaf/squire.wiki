@@ -24,6 +24,12 @@ When it looks right, press the **Roll** button.
 
 For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` and the like).
 
+## Looking things up
+
+Type **`/search`** and the name of a spell, feat, item, action or condition. Only you see the result: pick from the matches to read the entry, with its traits, details and full text. **Show in channel** shares it with the table. See [Commands](Commands#search-look-something-up).
+
+## Your IDs
+
 `/link` shows your Discord ID, the channel's ID and which character you're linked to.
 
 ## What you see

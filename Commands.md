@@ -1,6 +1,6 @@
 # Commands
 
-No command has options: type the command name and press Enter. Most open a **form**, a message only you see, with menus and buttons. `/r`, `/target` and `/hero` open a **pop-up** instead.
+No command has options: type the command name and press Enter. Most open a **form**, a message only you see, with menus and buttons. `/r`, `/search`, `/target` and `/hero` open a **pop-up** instead.
 
 ## `/roll`: anything your character can roll
 
@@ -41,6 +41,20 @@ A pop-up: a creature on the active scene (or **No target** to clear it), and **O
 ## `/hero`: GM gives Hero Points / Inspiration
 
 A pop-up: the character, and how many to give (1–3) or take away.
+
+## `/search`: look something up
+
+A pop-up: type a name or a few words (`fireball`, `grab`, `frightened`). Only you see the reply:
+
+| Matches | What you get |
+|---|---|
+| one | The entry itself. |
+| several | A menu of up to 25, best first, each with its kind and compendium ("Spell 3 · Spells"). Pick one to read it; the menu stays, so you can read another. |
+| none | "Nothing matches", try fewer or different words. |
+
+An entry shows its level, traits, details (cast, range, area, defense, price, bulk, prerequisites…), the full text and its source book. **Show in channel** posts it for everyone, with your name.
+
+It searches the compendiums the GM chose (see [Foundry Setup](Foundry-Setup#searchable-compendiums)) and works with Foundry closed. Names count most, then traits, then the text.
 
 ## `/link`
 

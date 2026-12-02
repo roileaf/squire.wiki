@@ -50,6 +50,17 @@ Creatures on the **active scene** are synced as possible targets, with their AC,
 |---|---|---|
 | Sync character stats to Discord | on | Turns automatic syncing on or off. |
 | Import Discord rolls into chat | on | Posts every Discord roll into this world's chat when a GM opens it. Secret rolls are whispered to GMs. |
+| Upload compendiums for /search | on | Uploads the searchable compendiums to the bot when the game system, one of their modules or the choice changes. |
+
+## Searchable compendiums
+
+**Configure Settings → Discord Roller → Choose compendiums** picks which item compendiums players can read with `/search`. By default: the game system's item compendiums (spells, feats, equipment, actions, conditions…), without effects, bestiaries and adventure content. Tick your homebrew compendiums to add them.
+
+**Players can read everything in a ticked compendium**, so leave out anything that would spoil the adventure. Text the system marks GM-only (PF2e's secret blocks) is never uploaded.
+
+**Save and upload** saves the choice and uploads at once; **Upload now** uploads again (e.g. after editing a world compendium). The window shows the last upload: how many entries, from how many compendiums. A full PF2e upload takes a little while; Foundry keeps working meanwhile.
+
+Without this, the module uploads by itself about 20 seconds after the world loads, but only when something changed: the system's version, a chosen compendium's module version, or the choice. Edits inside a world compendium need **Upload now**.
 
 ## Disconnecting a world
 
