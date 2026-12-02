@@ -48,13 +48,12 @@ Posts the active scene in the channel: the map with a lettered and numbered grid
 
 | Control | Who | What it does |
 |---|---|---|
-| **GM: switch scene** | GM | Show another shared scene (the active one and those in Foundry's navigation bar). Foundry activates it when the GM opens the world. Only there when more than one scene is shared. |
-| **GM: pick the token to move** | GM | Choose any token on the map. Players always move their own character. |
 | ↖ ⬆ ↗ ⬅ ➡ ↙ ⬇ ↘ | everyone | Move one square. Walls, closed doors, the map edge and other creatures stop you, and say why (only to you). |
 | **📍 Go to…** | everyone | Type a square, e.g. `F7`. The bot finds the shortest way around walls and enemies (allies can be passed through) and moves you there. |
 | **↩️ Undo** | everyone | Take back your last move (the GM can take back anyone's). |
 | **🔍 Whole map / Close up** | everyone | Big maps open close up around your token; switch to the whole map and back. |
 | **🔄** | everyone | Redraw with the latest positions. |
+| **👤 Token…** | everyone | A menu only you see. **Players:** the tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. **GM:** every token by its real name, and **Switch scene** (the active scene and those in Foundry's navigation bar; Foundry activates it when the GM opens the world). |
 
 Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement against the token's Speed, e.g. "This turn: 30 ft of 25 ft Speed (2 Strides)". The count starts again when another token moves.
 
