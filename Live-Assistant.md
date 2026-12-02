@@ -1,15 +1,17 @@
 # Live Assistant
 
-A GM-only helper in Foundry. The bot listens to your game's Discord voice channel and, when you ask, suggests what an NPC says, what's in the place the party just walked into, or what happens next. Answers are short, built from the story and everything in Foundry, and only you see them.
+A GM-only helper in Foundry. The bot listens to your game's Discord voice channel and, when you ask, suggests what an NPC says, what's in the place the party just walked into, or what happens next. Answers are built from the story and everything in Foundry, and only you see them.
 
 It's **off by default**, on both sides: the bot's `.env` and a Foundry setting. Players never see the button or the window.
 
 ## What it does
 
 - **Hears the table.** The bot joins one voice channel and turns each person's speech into text ("Name: text"). It keeps the recent transcript in memory.
-- **Answers when you ask.** Type a question or press a quick button (**What would they say?**, **What's here?**, **What next?**, **A name**). The answer streams in. **Fast** is quicker; **Deep** thinks longer.
-- **Knows your game.** Each question carries the recent transcript, the active scene and its journal, the combat tracker, your selected and targeted tokens, journal passages that match the question, and the Assistant Notes journal.
-- **Remembers what you keep.** **Save to memory** adds an answer to the **Assistant Notes** journal (GM-only). **End session and summarise** drafts a session summary you can edit before it's saved.
+- **Answers when you ask.** Type a question or press a quick button (**What would they say?**, **What's here?**, **What next?**, **A name**). Text typed in the box goes along with a quick button as extra detail ("Celdar is wearing the chain"). The answer streams in. **Fast** is quicker; **Deep** thinks longer.
+- **Answers about this moment.** It reacts to the last thing said at the table, in the language the table speaks, and writes in the style of your own journals: prose paragraphs, not bullet lists.
+- **NPCs you can read aloud.** **What would they say?** (select the NPC's token first) writes a roleplay passage: how the NPC looks and speaks and what they say right now, then up to 3 short branches under headings such as "If they press" or "If they threaten". It always uses the **Deep** model, because it's read at the table.
+- **Knows your game.** Each question carries the recent transcript, the active scene and its journal, the combat tracker, your selected and targeted tokens, journal and story-compendium passages that match the question (pick the compendiums under **Story compendiums**), and the Assistant Notes journal. A line under each answer says what was sent, and a readout shows the estimated tokens.
+- **Remembers what you keep.** **Save to memory** adds an answer to the **Assistant Notes** journal (GM-only). **End session and summarise** drafts a session summary you can edit before it's saved. **Clear the transcript** starts fresh without stopping.
 - **Never speaks, never posts to players.** It answers only when you ask.
 
 ## Set it up
@@ -58,6 +60,8 @@ docker build -t squire-whisper .
 docker run --gpus all -p 127.0.0.1:8790:8790 squire-whisper
 ```
 
+**Hebrew tables:** run `server.py --model ivrit-ai/whisper-large-v3-turbo-ct2 --lang he` for much better Hebrew at the same speed. When you press **Listen**, Foundry sends your campaign's names (characters, tokens, scenes, journal titles) so the transcriber spells them right.
+
 The default `ASSISTANT_STT_URL=http://127.0.0.1:8790` already points at it. The full flags are in `bot/whisper/README.md`.
 
 > **Never expose local Whisper to the internet.** It has no password. Keep it on `127.0.0.1` (the Docker example binds there) or a private network.
@@ -98,7 +102,7 @@ CLAUDE_PATH=C:\Users\you\.local\bin\claude.exe
 
 Claude runs with **no tools**: it can't read your files or run anything. It only gets the text the module sends.
 
-**Models.** `ASSISTANT_MODEL_FAST` (default `haiku`) answers **Fast**; `ASSISTANT_MODEL_DEEP` (default `sonnet`) answers **Deep** and the session summary.
+**Models.** `ASSISTANT_MODEL_FAST` (default `haiku`) answers **Fast**; `ASSISTANT_MODEL_DEEP` (default `sonnet`) answers **Deep**, the **What would they say?** button and the session summary.
 
 ## Players: consent and opt-out
 
