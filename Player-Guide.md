@@ -26,7 +26,7 @@ For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` 
 
 ## The battle map
 
-Type **`/map`** to see the fight: the active scene with every visible token. Move your character with the arrows, or press **Go to…** and type a square from the map edges, e.g. `F7`; the bot walks around walls and enemies and tells you how far you went and how much of your Speed that is. **Undo** takes back your last move. Control a familiar or companion too? Press **👤 Token…** and pick which of your tokens the arrows move; you can move only tokens you own in Foundry. See [Commands](Commands#map-the-battle-map).
+Type **`/map`** to see the fight: the active scene as your tokens see it, on a map only you see. Move your character with the arrows, or press **Go to…** and type a square from the map edges, e.g. `F7`; the bot walks around walls and enemies and tells you how far you went and how much of your Speed that is. **Undo** takes back your last move. Control a familiar or companion too? Pick which of your tokens the arrows move in the menu under the map; you can move only tokens you own in Foundry. See [Commands](Commands#map-the-battle-map).
 
 ## Looking things up
 

@@ -44,7 +44,7 @@ A pop-up: the character, and how many to give (1–3) or take away.
 
 ## `/map`: the battle map
 
-Posts the active scene in the channel: the map with a lettered and numbered grid and the tokens (green ring friendly, red hostile, yellow neutral; the token being moved has a white ring and its path this turn is drawn in gold). Under it:
+Shows the active scene, privately: only you see your map. A player's map shows what their own tokens see; the GM's shows every token by its real name. The map with a lettered and numbered grid and the tokens (green ring friendly, red hostile, yellow neutral; the token being moved has a white ring and its path this turn is drawn in gold). Under it:
 
 | Control | Who | What it does |
 |---|---|---|
@@ -53,7 +53,9 @@ Posts the active scene in the channel: the map with a lettered and numbered grid
 | **↩️ Undo** | everyone | Take back your last move (the GM can take back anyone's). |
 | **🔍 Whole map / Close up** | everyone | Big maps open close up around your token; switch to the whole map and back. |
 | **🔄** | everyone | Redraw with the latest positions. |
-| **👤 Token…** | everyone | A menu only you see. **Players:** the tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. **GM:** every token by its real name, **Switch scene** (the active scene and those in Foundry's navigation bar; Foundry activates it when the GM opens the world) and **👁️ Full map (only you)**: the whole scene with real names and no fog. |
+| **Your token** menu | players with several tokens | The tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. |
+| **Token to move** menu | GM | Every token by its real name. |
+| **Switch scene** menu | GM | The active scene and those in Foundry's navigation bar, when there's more than one; Foundry activates the pick when the GM opens the world. |
 
 Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement and says what it costs and what's left, in the system's terms:
 
@@ -67,7 +69,7 @@ Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up th
 
 The count starts again when another token moves. Speed comes from the character sheet (PF2e, SF2e, D&D 5e, Draw Steel).
 
-**Vision.** When the scene has Token Vision on in Foundry, the map shows what the party sees together: what's in line of sight of a player's token and lit (daylight, a lamp, a torch, or within darkvision), drawn like Foundry: lights glow in their colour and stop at walls. Other places are black, or dimmed where explored. Creatures out of sight aren't drawn; one the party only hears shows as a dashed outline with no name. Unseen creatures don't steer **Go to…**: if your path runs into one, you stop next to it ("something you couldn't see is in the way").
+**Vision.** When the scene has Token Vision on in Foundry, your map shows what your tokens see, like your view in Foundry: what's in line of sight of them and lit (daylight, a lamp, a torch, or within darkvision), drawn like Foundry: lights glow in their colour and stop at walls. Other places are black, or dimmed where explored. Creatures out of sight aren't drawn; one you only hear shows as a dashed outline with no name. Unseen creatures don't steer **Go to…**: if your path runs into one, you stop next to it ("something you couldn't see is in the way").
 
 Moves reach Foundry when the GM opens the world. Square grids only.
 
