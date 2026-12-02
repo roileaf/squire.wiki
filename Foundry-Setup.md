@@ -50,7 +50,7 @@ Creatures on the **active scene** are synced as possible targets, with their AC,
 |---|---|---|
 | Sync character stats to Discord | on | Turns automatic syncing on or off. |
 | Import Discord rolls into chat | on | Posts every Discord roll into this world's chat when a GM opens it. Secret rolls are whispered to GMs. |
-| Share the active scene with Discord | on | Sends the active scene to the bot for `/map`: the map area (background and visible tiles below the roofs), walls, and visible tokens with their images and Speed. Hidden tokens and tiles are never sent. It re-syncs a few seconds after a token, wall or tile changes, or the active scene changes. Square grids only. |
+| Share scenes with Discord | on | Sends the active scene and the scenes in the navigation bar to the bot for `/map` (the GM can switch between them there): the map area (background and visible tiles below the roofs), walls, and visible tokens with their images and Speed. Hidden tokens and tiles are never sent. A scene re-syncs a few seconds after one of its tokens, walls or tiles changes; backgrounds are sent again only when they change. Square grids only. |
 | Upload compendiums for /search | on | Uploads the searchable compendiums to the bot when the game system, one of their modules or the choice changes. |
 
 ## Searchable compendiums

@@ -48,6 +48,7 @@ Posts the active scene in the channel: the map with a lettered and numbered grid
 
 | Control | Who | What it does |
 |---|---|---|
+| **GM: switch scene** | GM | Show another shared scene (the active one and those in Foundry's navigation bar). Foundry activates it when the GM opens the world. Only there when more than one scene is shared. |
 | **GM: pick the token to move** | GM | Choose any token on the map. Players always move their own character. |
 | ↖ ⬆ ↗ ⬅ ➡ ↙ ⬇ ↘ | everyone | Move one square. Walls, closed doors, the map edge and other creatures stop you, and say why (only to you). |
 | **📍 Go to…** | everyone | Type a square, e.g. `F7`. The bot finds the shortest way around walls and enemies (allies can be passed through) and moves you there. |

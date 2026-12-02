@@ -53,7 +53,9 @@ Targets come from the **active scene** in Foundry. When a creature isn't listed,
 
 **`/map`** posts the active scene in the channel, so a fight can go on between sessions. Pick a creature in **GM: pick the token to move**, then move it with the arrows or **Go to…**. Players move only their own character. **Undo** takes back anyone's move for you. Moves reach Foundry when you open the world; until then the bot's map is the one that counts, and a fresh sync from Foundry keeps the Discord moves.
 
-What players see is what Foundry shows them: hidden tokens and hidden tiles aren't sent, and a creature's name appears only if its token shows the name on hover or always (otherwise "Creature"). Fog of war and vision aren't applied: the whole map area is shown, so switch the active scene only when the party may see it, or turn off **Share the active scene with Discord**.
+**Switching scenes:** **GM: switch scene** (at the top, when more than one scene is shared) lists the active scene and every scene in Foundry's navigation bar. Pick one and `/map` shows it to everyone at once; Foundry makes it the active scene when you next open the world. To offer a scene for switching, put it in the navigation bar in Foundry (and open the world once so it uploads). Activating a scene in Foundry switches `/map` too.
+
+What players see is what Foundry shows them: hidden tokens and hidden tiles aren't sent, and a creature's name appears only if its token shows the name on hover or always (otherwise "Creature"). Fog of war and vision aren't applied: the whole map area of the scene on show is visible, so only switch to a scene when the party may see it. Players never see the scene list's other maps unless you switch to them. To share nothing, turn off **Share scenes with Discord**.
 
 ## Rolling as a PC or a creature
 
