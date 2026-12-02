@@ -67,7 +67,7 @@ Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up th
 
 The count starts again when another token moves. Speed comes from the character sheet (PF2e, SF2e, D&D 5e, Draw Steel).
 
-**Vision.** When the scene has Token Vision on in Foundry, the map shows what the party sees together: what's in line of sight of a player's token and lit (daylight, a lamp, a torch, or within darkvision). Other squares are black, or dimmed once explored. Creatures out of sight aren't drawn, and they don't steer **Go to…**: if your path runs into one, you stop next to it ("something you couldn't see is in the way").
+**Vision.** When the scene has Token Vision on in Foundry, the map shows what the party sees together: what's in line of sight of a player's token and lit (daylight, a lamp, a torch, or within darkvision), drawn like Foundry: lights glow in their colour and stop at walls. Other places are black, or dimmed where explored. Creatures out of sight aren't drawn; one the party only hears shows as a dashed outline with no name. Unseen creatures don't steer **Go to…**: if your path runs into one, you stop next to it ("something you couldn't see is in the way").
 
 Moves reach Foundry when the GM opens the world. Square grids only.
 
