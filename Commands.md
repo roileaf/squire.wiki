@@ -1,6 +1,6 @@
 # Commands
 
-No command has options: type the command name and press Enter. Most open a **form**, a message only you see, with menus and buttons. `/r`, `/search`, `/target` and `/hero` open a **pop-up** instead.
+Most commands have no options: type the name and press Enter. (`/assistant` takes a subcommand.) Most open a **form**, a message only you see, with menus and buttons. `/r`, `/search`, `/target` and `/hero` open a **pop-up** instead.
 
 ## `/roll`: anything your character can roll
 
