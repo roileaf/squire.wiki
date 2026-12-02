@@ -55,7 +55,17 @@ Posts the active scene in the channel: the map with a lettered and numbered grid
 | **🔄** | everyone | Redraw with the latest positions. |
 | **👤 Token…** | everyone | A menu only you see. **Players:** the tokens you own in Foundry (your character, a familiar, a companion); pick which one the arrows move. **GM:** every token by its real name, and **Switch scene** (the active scene and those in Foundry's navigation bar; Foundry activates it when the GM opens the world). |
 
-Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement against the token's Speed, e.g. "This turn: 30 ft of 25 ft Speed (2 Strides)". The count starts again when another token moves.
+Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement and says what it costs and what's left, in the system's terms:
+
+| System | Example |
+|---|---|
+| PF2e, SF2e | This turn: 30 ft = 2 Strides (2 actions), 20 ft left in this Stride. |
+| D&D 5e | This turn: 45 ft: needs the Dash action, 15 ft left. |
+| Draw Steel | This turn: 7 squares: move action + main action, 3 left. |
+| Daggerheart | This turn: 4 squares, within Close range (part of an action), 2 left. Beyond Close range (6 squares): may need an Agility Roll. |
+| Others | This turn: 20 ft of 30 ft Speed, 10 ft left. |
+
+The count starts again when another token moves. Speed comes from the character sheet (PF2e, SF2e, D&D 5e, Draw Steel).
 
 Moves reach Foundry when the GM opens the world. Square grids only.
 
