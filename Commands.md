@@ -91,6 +91,15 @@ It searches the compendiums the GM chose (see [Foundry Setup](Foundry-Setup#sear
 
 Shows your Discord ID, this channel's ID and your linked character in this campaign. Only you see the reply.
 
+## `/assistant`: opt out of the live assistant
+
+Only exists when the bot runs with `ASSISTANT=on` (see [Live Assistant](Live-Assistant)). Only you see the replies.
+
+| Subcommand | What it does |
+|---|---|
+| `/assistant optout` | The bot stops transcribing your voice and deletes your lines it already has. |
+| `/assistant optin` | Lets it transcribe you again. |
+
 ## `/kingdom`: Kingmaker kingdom turn (PF2e)
 
 See [Kingdom Turn](Kingdom-Turn).

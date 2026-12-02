@@ -10,6 +10,7 @@
 - [Player Guide](Player-Guide)
 - [GM Guide](GM-Guide)
 - [Commands](Commands)
+- [Live Assistant](Live-Assistant) (voice, GM-only)
 
 **Systems**
 - [Pathfinder 2e / Starfinder 2e](Pathfinder-2e)

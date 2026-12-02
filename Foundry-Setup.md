@@ -53,6 +53,17 @@ Creatures on the **active scene** are synced as possible targets, with their AC,
 | Share scenes with Discord | on | Sends the active scene and the scenes in the navigation bar to the bot for `/map` (the GM can switch between them there): the map area (background and visible tiles below the roofs), walls and doors, lights, darkness and Global Illumination, and visible tokens with their images, Speed, vision, light, facing and senses, plus the linked players' explored fog. Hidden tokens and tiles are never sent. A scene re-syncs a few seconds after one of its tokens, walls, lights or tiles changes; backgrounds are sent again only when they change. Square grids only. |
 | Upload compendiums for /search | on | Uploads the searchable compendiums to the bot when the game system, one of their modules or the choice changes. |
 
+## Live assistant
+
+Two settings in **Configure Settings → Squire**, both per world:
+
+| Setting | Default | What it does |
+|---|---|---|
+| Live assistant | off | Adds a GM-only hat button to the **Tokens** scene controls that opens the assistant window. Needs the bot running with `ASSISTANT=on`. Reload after changing it. |
+| Live assistant context size | 30000 | How many tokens of journals, notes and scene each question may carry. Larger is more thorough, slower and costlier. |
+
+In the window, **Story compendiums** picks adventure compendiums (e.g. Kingmaker's journals) the assistant may search. See [Live Assistant](Live-Assistant).
+
 ## Searchable compendiums
 
 **Configure Settings → Squire → Choose compendiums** picks which item compendiums players can read with `/search`. By default: the game system's item compendiums (spells, feats, equipment, actions, conditions…), without effects, bestiaries and adventure content. Tick your homebrew compendiums to add them.

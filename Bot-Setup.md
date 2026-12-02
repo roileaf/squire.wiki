@@ -51,6 +51,24 @@ The log should say `HTTP API listening on :8787` and `Logged in to Discord as â€
 
 Run `npm run register` again whenever an update adds or changes commands, and `npm install` again when an update adds packages (the changelog says so). Since `/map`, the bot draws images with `@napi-rs/canvas`, which comes prebuilt for Windows, macOS, Linux and Raspberry Pi (64-bit).
 
+## Live Assistant (optional)
+
+Off unless you set `ASSISTANT=on`. When it's off, the bot loads no voice code and has no `/assistant` command. Setup, providers and privacy are on [Live Assistant](Live-Assistant). Add these to `.env`:
+
+| Variable | What it is |
+|---|---|
+| `ASSISTANT` | `on` to enable. |
+| `ASSISTANT_STT_URL` | The speech-to-text server. Default `http://127.0.0.1:8790` (the local Whisper in `bot/whisper`). |
+| `ASSISTANT_STT_KEY` | Optional. API key for a cloud transcriber. |
+| `ASSISTANT_STT_MODEL` | Optional. Model name the transcriber expects, e.g. `whisper-1`. |
+| `ASSISTANT_STT_LANGUAGE` | Optional. Language code like `he` or `en`. Empty detects it. |
+| `ASSISTANT_LLM` | `claude-code` (default, the Claude Code CLI on this machine) or `anthropic` (the API). |
+| `ANTHROPIC_API_KEY` | Needed when `ASSISTANT_LLM=anthropic`. |
+| `ASSISTANT_MODEL_FAST` / `ASSISTANT_MODEL_DEEP` | Models for **Fast** and **Deep**. Default `haiku` and `sonnet`. |
+| `CLAUDE_PATH` | Path to the Claude Code program, default `claude`. On Windows use the `claude.exe`, not a `.cmd` shim. |
+
+After enabling it, run `npm run register` to add `/assistant`, then restart the bot. It also asks Discord for the **Guild Voice States** intent, which needs no switch in the developer portal.
+
 ## Keeping it running
 
 `npm start` stops when you close the window. To keep the bot running in the background, start it again after a crash, and start it when the computer starts, pick the method for your system below. Run every command **in the bot folder** (the one with `.env`), because the bot reads `.env` from the folder it starts in.

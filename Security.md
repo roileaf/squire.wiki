@@ -18,6 +18,17 @@ The bot **refuses to start** inside a Foundry module folder. Copy it elsewhere (
 - Players can roll only as their own linked character, and only in linked channels. `ALLOWED_CHANNEL_IDS` narrows that further.
 - The bot's HTTP API requires `FOUNDRY_TOKEN` for everything except `/api/health`, and only accepts browser requests from `FOUNDRY_ORIGIN`.
 
+## Live Assistant: what leaves your machines
+
+Only if you turn it on (see [Live Assistant](Live-Assistant)):
+
+- **Transcript text and Foundry context** (scene, journals, combat, tokens) go to **Anthropic**, whichever Claude provider you pick.
+- **Audio** goes to the transcriber. Local Whisper keeps it on your machine; a cloud endpoint receives it.
+- **No audio is stored.** The transcript stays in the bot's memory and is cleared when listening stops. Logs hold counts and timings only.
+- Players are told in Discord and can run `/assistant optout`, which deletes their lines at once.
+- Local Whisper has no password. Never expose it to the internet; keep it on `127.0.0.1` or a private network.
+- Claude runs with no tools, and answers reach only the GM's window. Keep `ANTHROPIC_API_KEY` secret like the other tokens.
+
 ## Discord permissions
 
 The bot needs only View Channel, Send Messages, Send Messages in Threads and Read Message History (permissions integer `274877975552`). Avoid giving it Administrator.
