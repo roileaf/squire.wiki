@@ -49,7 +49,7 @@ npm start
 
 The log should say `HTTP API listening on :8787` and `Logged in to Discord as …`.
 
-Run `npm run register` again whenever an update adds or changes commands.
+Run `npm run register` again whenever an update adds or changes commands, and `npm install` again when an update adds packages (the changelog says so). Since `/map`, the bot draws images with `@napi-rs/canvas`, which comes prebuilt for Windows, macOS, Linux and Raspberry Pi (64-bit).
 
 ## Keeping it running
 

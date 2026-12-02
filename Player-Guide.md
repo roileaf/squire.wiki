@@ -24,6 +24,10 @@ When it looks right, press the **Roll** button.
 
 For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` and the like).
 
+## The battle map
+
+Type **`/map`** to see the fight: the active scene with every visible token. Move your character with the arrows, or press **Go to…** and type a square from the map edges, e.g. `F7`; the bot walks around walls and enemies and tells you how far you went and how much of your Speed that is. **Undo** takes back your last move. See [Commands](Commands#map-the-battle-map).
+
 ## Looking things up
 
 Type **`/search`** and the name of a spell, feat, item, action or condition. Only you see the result: pick from the matches to read the entry, with its traits, details and full text. **Show in channel** shares it with the table. See [Commands](Commands#search-look-something-up).

@@ -49,6 +49,12 @@ You can press any player's buttons yourself if they're away.
 
 Targets come from the **active scene** in Foundry. When a creature isn't listed, open its scene so it syncs.
 
+## The battle map
+
+**`/map`** posts the active scene in the channel, so a fight can go on between sessions. Pick a creature in **GM: pick the token to move**, then move it with the arrows or **Go to…**. Players move only their own character. **Undo** takes back anyone's move for you. Moves reach Foundry when you open the world; until then the bot's map is the one that counts, and a fresh sync from Foundry keeps the Discord moves.
+
+What players see is what Foundry shows them: hidden tokens and hidden tiles aren't sent, and a creature's name appears only if its token shows the name on hover or always (otherwise "Creature"). Fog of war and vision aren't applied: the whole map area is shown, so switch the active scene only when the party may see it, or turn off **Share the active scene with Discord**.
+
 ## Rolling as a PC or a creature
 
 - In the `/roll` form, **Who rolls?** has two menus: **A character** (your own PC first, then the other PCs) and **A creature on the scene**. Each holds 25; if the scene has more creatures, the form says only the first 25 fit.

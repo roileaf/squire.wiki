@@ -42,6 +42,23 @@ A pop-up: a creature on the active scene (or **No target** to clear it), and **O
 
 A pop-up: the character, and how many to give (1–3) or take away.
 
+## `/map`: the battle map
+
+Posts the active scene in the channel: the map with a lettered and numbered grid and the tokens (green ring friendly, red hostile, yellow neutral; the token being moved has a white ring and its path this turn is drawn in gold). Under it:
+
+| Control | Who | What it does |
+|---|---|---|
+| **GM: pick the token to move** | GM | Choose any token on the map. Players always move their own character. |
+| ↖ ⬆ ↗ ⬅ ➡ ↙ ⬇ ↘ | everyone | Move one square. Walls, closed doors, the map edge and other creatures stop you, and say why (only to you). |
+| **📍 Go to…** | everyone | Type a square, e.g. `F7`. The bot finds the shortest way around walls and enemies (allies can be passed through) and moves you there. |
+| **↩️ Undo** | everyone | Take back your last move (the GM can take back anyone's). |
+| **🔍 Whole map / Close up** | everyone | Big maps open close up around your token; switch to the whole map and back. |
+| **🔄** | everyone | Redraw with the latest positions. |
+
+Distances use the scene's diagonal rule (PF2e: 5, 10, 5…). The card adds up this turn's movement against the token's Speed, e.g. "This turn: 30 ft of 25 ft Speed (2 Strides)". The count starts again when another token moves.
+
+Moves reach Foundry when the GM opens the world. Square grids only.
+
 ## `/search`: look something up
 
 A pop-up: type a name or a few words (`fireball`, `grab`, `frightened`). Only you see the reply:
