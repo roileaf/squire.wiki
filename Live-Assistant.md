@@ -108,6 +108,8 @@ Claude runs with **no tools**: it can't read your files or run anything. It only
 
 **Quick buttons on a local model.** With `ASSISTANT_FAST_LLM=openai` and `ASSISTANT_FAST_MODEL=squire-gemma`, **What's here**, **What's next**, **Name** and **Fast** questions are answered by Ollama, while **What would they say?** and **Deep** stay on Claude, since those lines are read aloud. Local answers start in a second or two. On a 16 GB card a 12B model fits next to Whisper and Foundry; bigger local models leave too little memory during play.
 
+**Switching the local model off for a night.** Once the bot has a local model, the assistant window's **Local model** section shows two ticks: **Summaries on the local model** and **Quick answers on the local model**. Untick one to send that job to Claude instead, for example when a heavy scene needs the GPU. The choice is saved per world and applies from the next question or summary, with no restart. A job the bot has no local model for is greyed out.
+
 ## Players: consent and opt-out
 
 - Listening starts only when you press **Listen**.
