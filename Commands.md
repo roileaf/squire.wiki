@@ -46,6 +46,10 @@ A pop-up: the character, and how many to give (1–3) or take away.
 
 Shows the active scene, privately: only you see your map. A player's map shows what their own tokens see; the GM's shows every token by its real name. The map with a lettered and numbered grid and the tokens (green ring friendly, red hostile, yellow neutral; the token being moved has a white ring and its path this turn is drawn in gold). Under it:
 
+![A player's private /map after moving through a doorway: path drawn in gold, Speed used this turn](images/map-player.png)
+
+![The GM's /map: every token by its real name and the Token to move menu](images/map-gm.png)
+
 | Control | Who | What it does |
 |---|---|---|
 | ↖ ⬆ ↗ ⬅ ➡ ↙ ⬇ ↘ | everyone | Move one square. Walls, closed doors, the map edge and other creatures stop you, and say why (only to you). |
@@ -82,6 +86,10 @@ A pop-up: type a name or a few words (`fireball`, `grab`, `frightened`). Only yo
 | one | The entry itself. |
 | several | A menu of up to 25, best first, each with its kind and compendium ("Spell 3 · Spells"). Pick one to read it; the menu stays, so you can read another. |
 | none | "Nothing matches", try fewer or different words. |
+
+![/search with several matches: a private menu to pick from](images/search-menu.png)
+
+![/search with one match: the entry and Show in channel](images/search-result.png)
 
 An entry shows its level, traits, details (cast, range, area, defense, price, bulk, prerequisites…), the full text and its source book. **Show in channel** posts it for everyone, with your name.
 

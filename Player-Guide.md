@@ -28,9 +28,13 @@ For free dice, type **`/r`** and enter a formula such as `2d6+3` (also `4d6kh3` 
 
 Type **`/map`** to see the fight: the active scene as your tokens see it, on a map only you see. Move your character with the arrows, or press **Go to…** and type a square from the map edges, e.g. `F7`; the bot walks around walls and enemies and tells you how far you went and how much of your Speed that is. **Undo** takes back your last move. Control a familiar or companion too? Pick which of your tokens the arrows move in the menu under the map; you can move only tokens you own in Foundry. See [Commands](Commands#map-the-battle-map).
 
+![A player's private /map after moving through a doorway: path drawn in gold, Speed used this turn](images/map-player.png)
+
 ## Looking things up
 
 Type **`/search`** and the name of a spell, feat, item, action or condition. Only you see the result: pick from the matches to read the entry, with its traits, details and full text. **Show in channel** shares it with the table. See [Commands](Commands#search-look-something-up).
+
+![/search with one match: the entry and Show in channel](images/search-result.png)
 
 ## Your IDs
 

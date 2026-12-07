@@ -53,6 +53,8 @@ Targets come from the **active scene** in Foundry. When a creature isn't listed,
 
 **`/map`** shows the active scene, so a fight can go on between sessions. Every map is private: each player sees their own, and yours shows every token, real names, no fog. Its **Token to move** menu lists every token by its real name (a creature whose name is hidden from players says so, e.g. *players see "Creature"*). Pick one, then move it with the arrows or **Go to…**. Players only ever see the names they may see. Players move only the tokens they own in Foundry: their character, plus any familiar or companion you give them ownership of. **Undo** takes back anyone's move for you. Moves reach Foundry when you open the world; until then the bot's map is the one that counts, and a fresh sync from Foundry keeps the Discord moves.
 
+![The GM's /map: every token by its real name and the Token to move menu](images/map-gm.png)
+
 **Switching scenes:** **Switch scene** (the menu under your map, when more than one scene is shared) lists the active scene and every scene in Foundry's navigation bar. Pick one and `/map` shows it to everyone from then on (players press 🔄 or open `/map` again); Foundry makes it the active scene when you next open the world. To offer a scene for switching, put it in the navigation bar in Foundry (and open the world once so it uploads). Activating a scene in Foundry switches `/map` too.
 
 What players see is what Foundry shows them: hidden tokens and hidden tiles aren't sent, and a creature's name appears only if its token shows the name on hover or always (otherwise "Creature"). A token with the **Secret** disposition gets a grey ring, so its attitude doesn't show.
