@@ -106,6 +106,8 @@ Claude runs with **no tools**: it can't read your files or run anything. It only
 
 **Summaries on a local model (no Claude tokens).** Set `ASSISTANT_SUMMARY_LLM=openai` and `ASSISTANT_SUMMARY_MODEL=squire-gemma` to write the session summary with [Ollama](https://ollama.com) on the bot machine (setup in the bot README: Gemma 3 12B, about 8 GB of VRAM, fits next to local Whisper on a 16 GB card). Long sessions are summarised in parts and merged, so a 4-hour session takes about a minute or two. The summary opens with **What happened**, the story of the session in order, then places, NPCs, decisions, open threads and improvised facts. Expect plainer prose than Claude; it's a draft you edit before saving.
 
+**Quick buttons on a local model.** With `ASSISTANT_FAST_LLM=openai` and `ASSISTANT_FAST_MODEL=squire-gemma`, **What's here**, **What's next**, **Name** and **Fast** questions are answered by Ollama, while **What would they say?** and **Deep** stay on Claude, since those lines are read aloud. Local answers start in a second or two. On a 16 GB card a 12B model fits next to Whisper and Foundry; bigger local models leave too little memory during play.
+
 ## Players: consent and opt-out
 
 - Listening starts only when you press **Listen**.
