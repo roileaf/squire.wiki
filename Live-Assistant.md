@@ -104,6 +104,8 @@ Claude runs with **no tools**: it can't read your files or run anything. It only
 
 **Models.** `ASSISTANT_MODEL_FAST` (default `haiku`) answers **Fast**; `ASSISTANT_MODEL_DEEP` (default `sonnet`) answers **Deep**, the **What would they say?** button and the session summary.
 
+**Summaries on a local model (no Claude tokens).** Set `ASSISTANT_SUMMARY_LLM=openai` and `ASSISTANT_SUMMARY_MODEL=squire-gemma` to write the session summary with [Ollama](https://ollama.com) on the bot machine (setup in the bot README: Gemma 3 12B, about 8 GB of VRAM, fits next to local Whisper on a 16 GB card). Long sessions are summarised in parts and merged, so a 4-hour session takes about a minute or two. The summary opens with **What happened**, the story of the session in order, then places, NPCs, decisions, open threads and improvised facts. Expect plainer prose than Claude; it's a draft you edit before saving.
+
 ## Players: consent and opt-out
 
 - Listening starts only when you press **Listen**.
@@ -117,7 +119,7 @@ Tell your players before you start. It's their voice.
 - **Transcript text and Foundry context go to Anthropic**, with both providers (Claude Code and the API). That means what people said, plus the scene, journal passages, combat and token details sent with each question.
 - **Audio goes to the transcriber.** With local Whisper it never leaves your machine. With a cloud endpoint, that service receives the audio.
 - **No audio is stored**, by Squire or in its logs. Bot logs hold counts and timings, never text.
-- **The transcript lives only in the bot's memory**, for the last 4 hours at most. It is cleared when you press **Stop**, or after the session summary comes back if you asked for one first. It is never written to disk.
+- **The transcript lives only in the bot's memory**, for the last 6 hours at most. It is cleared when you press **Stop**, or after the session summary comes back if you asked for one first. It is never written to disk.
 - **The Assistant Notes journal is GM-only.** It holds only what you choose to save.
 - Transcripts are speech-to-text and contain mistakes. Check summaries before you save them.
 
