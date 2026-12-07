@@ -25,10 +25,14 @@ Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerhea
 - [Player Guide](Player-Guide): `/roll`, damage, targets, rerolls, spell saves.
 - [GM Guide](GM-Guide): DCs, reveals, requests, rolling as creatures, applying results in Foundry.
 - [Commands](Commands): every command and what its form does.
+- [The battle map](Commands#map-the-battle-map): `/map` shows the active scene privately; move your token from Discord, around walls and doors.
+- [Looking things up](Commands#search-look-something-up): `/search` for spells, feats, conditions and rules.
+- [Live Assistant](Live-Assistant): a GM-only window in Foundry that listens to the session voice channel and helps with rules, NPCs and recaps.
 
 ## Game systems
 
 - [Pathfinder 2e and Starfinder 2e](Pathfinder-2e)
+- [Kingdom Turn](Kingdom-Turn): `/kingdom` for Kingmaker kingdom management
 - [D&D 5e](DnD-5e)
 - [Draw Steel](Draw-Steel)
 - [Daggerheart](Daggerheart)
@@ -41,4 +45,4 @@ Supported systems: **Pathfinder 2e, Starfinder 2e, D&D 5e, Draw Steel, Daggerhea
 
 ## Status
 
-**0.3.x is a prerelease.** PF2e has been played live. SF2e, D&D 5e, Draw Steel and Daggerheart have only been tested against sample data so far. Please [report issues](https://github.com/roileaf/squire/issues).
+**Current release: 1.1.x.** PF2e has been played live. SF2e, D&D 5e, Draw Steel and Daggerheart have only been tested against sample data so far. Please [report issues](https://github.com/roileaf/squire/issues).

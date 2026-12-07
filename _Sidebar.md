@@ -10,6 +10,8 @@
 - [Player Guide](Player-Guide)
 - [GM Guide](GM-Guide)
 - [Commands](Commands)
+- [Battle map](Commands#map-the-battle-map) (`/map`)
+- [Search](Commands#search-look-something-up) (`/search`)
 - [Live Assistant](Live-Assistant) (voice, GM-only)
 
 **Systems**
