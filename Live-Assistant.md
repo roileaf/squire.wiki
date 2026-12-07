@@ -108,6 +108,8 @@ Claude runs with **no tools**: it can't read your files or run anything. It only
 
 **Quick buttons on a local model.** With `ASSISTANT_FAST_LLM=openai` and `ASSISTANT_FAST_MODEL=squire-gemma`, **What's here**, **What's next**, **Name** and **Fast** questions are answered by Ollama, while **What would they say?** and **Deep** stay on Claude, since those lines are read aloud. Local answers start in a second or two. On a 16 GB card a 12B model fits next to Whisper and Foundry; bigger local models leave too little memory during play.
 
+**Pinning journals and actors.** Drag a journal, a journal page or an actor from the sidebar onto the assistant window, or select tokens and press **Pin selected**. Each pin shows as a chip above the question box and its text goes with every question (up to about 30% of the context budget) until you click its ×. Selected and targeted tokens are always sent briefly anyway; pin them when the assistant needs their full description.
+
 **Answer language.** Answers follow the language of your typed question, else the table talk, else English (the journals' language). To fix it, pick a language under **Options** in the assistant window; quick buttons then answer in it even before anyone has spoken.
 
 **Switching the local model off for a night.** Once the bot has a local model, the assistant window's **Options** section shows two ticks: **Summaries on the local model** and **Quick answers on the local model**. Untick one to send that job to Claude instead, for example when a heavy scene needs the GPU. The choice is saved per world and applies from the next question or summary, with no restart. A job the bot has no local model for is greyed out.
