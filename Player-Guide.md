@@ -12,7 +12,7 @@ Other parts of the `/roll` form:
 
 | Part | Use |
 |---|---|
-| **Options** | Advantage / disadvantage (5e, Daggerheart), edge / bane / double edge / double bane (Draw Steel), or an alternate version of an attack, e.g. **MAP 2 (−5)** or **MAP 3 (−10)** in PF2e. Only options that fit the roll are offered. |
+| **Options** | Advantage / disadvantage (5e, Daggerheart; in 5e it's pre-picked from conditions), edge / bane / double edge / double bane (Draw Steel), or an alternate version of an attack, e.g. **MAP 2 (−5)** or **MAP 3 (−10)** in PF2e. Only options that fit the roll are offered. |
 | **Modifier…** | A pop-up for a situational bonus or penalty, e.g. `2` or `-1`. Snapshots don't include temporary buffs, so add them here. |
 | **Secret** | Only the GM sees the result. |
 | **Target** | The creature you attack or affect, from the active scene (PF2e/SF2e, 5e). Healing spells can also target PCs. |
